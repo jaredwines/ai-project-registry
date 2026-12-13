@@ -137,6 +137,26 @@ Use authorized GitHub access in ChatGPT or an authorized repository-access mecha
 
 Preserve higher-priority and project-specific instructions. Resolve inaccessible required sources before acting on them. Use Optimon for applicable planning requests and the Universal README Template for applicable README work, according to their authoritative rules and existing authorization. For work outside the public directory, use a source explicitly provided and authorized by the user; do not infer or disclose nonpublic projects.
 
+### Project Installation Routing and Isolation
+
+Use the same request to install, update and verify a designated project, while allowing each project to retain its own installation and maintenance procedure:
+
+> Install, update, and verify the designated AI project using https://github.com/jaredwines/ai-projects for discovery when necessary.
+>
+> Identify the intended project and follow its authoritative installation, update, and verification procedures. Use the Project Source Framework where applicable; otherwise follow the project's native procedure.
+>
+> Preserve existing instructions, integrations, permissions, project-specific safeguards, and unrelated content. Operate only within the authorized project scope. Do not initialize or modify unrelated projects.
+>
+> I authorize this targeted operation only. Do not use browser control or initiate another unnecessary planning or audit cycle. Follow any required project-specific planning and verification safeguards.
+>
+> Report actual changes, verification results, and remaining limitations.
+
+Identify and confirm the target project, repository, and applicable configuration before any modification. If the target is already supplied or configured, use it directly; the registry is optional and must not redirect an existing project. If the target is ambiguous or conflicts with the current project, resolve that ambiguity before proceeding. For nonpublic projects, use explicitly provided and authorized sources without exposing their identities, links or contents in this public registry.
+
+Follow the [Project Source Framework](https://github.com/jaredwines/project-source-framework) for applicable ChatGPT Projects and each independent project's native procedures otherwise. Retrieve and follow the actual project-owned governing sources and required dependencies. Installation of the registry's own discovery instruction, documented in [Installation](#installation), is a distinct operation and does not install any listed project.
+
+During ordinary project operation, keep project instructions, state, records, and permissions separate. Retrieve other projects only when explicitly requested within applicable authorization or necessary for a documented, applicable dependency. Do not load unrelated instructions or expand authorized scope. A known project can operate without the registry when its required sources are available. Registry discovery grants no access, governing authority, write permission, or automatic installation or update of downstream projects.
+
 ## Maintenance
 
 Include public repositories that provide reusable AI methodologies, frameworks, templates or integrations; own authoritative AI project sources; explicitly support AI-assisted operations; or are meaningful supporting dependencies. Ordinary AI-assisted software development alone is insufficient. Respect user-approved exclusions; do not add excluded projects without separate approval.
