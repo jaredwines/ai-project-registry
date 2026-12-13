@@ -2,7 +2,7 @@
 
 A public discovery and navigation index for Jared Wines' AI project ecosystem across ChatGPT, Codex, and other authorized AI integrations. Each listed project remains independent. This registry is not a governing framework and grants no access or execution authority.
 
-**AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
+**AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
 ## Quick Start
 
@@ -14,7 +14,7 @@ A public discovery and navigation index for Jared Wines' AI project ecosystem ac
 
 | Source | Responsibility |
 | --- | --- |
-| [README.md](README.md) | Project directory, relationships, source routing and registry maintenance guidance |
+| [README.md](README.md) | Project directory, relationships, source routing, installation, verification and registry maintenance guidance |
 
 ## Project Directory
 
@@ -63,6 +63,72 @@ This directory lists verified public projects only. GitHub archival status is di
 
 These relationships are navigational, not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
 
+## Installation
+
+The registry works on demand without installation; see [Source Authority and Usage](#source-authority-and-usage). Persistent integration is optional and requires authorized repository access and permission to edit the active instruction settings or files. No skill, plugin installation, local registry clone, framework or synchronization service is required by the registry itself.
+
+### Shared discovery instruction
+
+Use the same instruction in both ChatGPT and Codex:
+
+> **AI Project Discovery**
+>
+> When project discovery or routing is relevant, use https://github.com/jaredwines/ai-projects as the AI Project Registry. Retrieve its authoritative README through authorized access and follow the relevant project's governing sources.
+>
+> Respect existing instructions, permissions, and safeguards. Registry discovery does not authorize execution. Avoid unnecessary retrieval and disclose unavailable required sources.
+
+This section is the canonical text for the installed discovery instruction. Updates to the registry directory are retrieved when relevant; they do not require reinstalling the instruction.
+
+### ChatGPT
+
+1. Identify the intended account and its existing Custom Instructions. Confirm the user has authorized access to the registry.
+2. In Settings → Personalization → Custom Instructions, append or update only the shared discovery instruction, preserving Optimon and all other instructions. Keep Custom Instructions enabled as appropriate. If the settings interface or available space prevents a safe change, provide the exact text and a manual handoff; do not truncate or replace unrelated content.
+3. Save and verify in a fresh conversation. Project-specific instructions remain applicable and may take precedence; do not edit them merely to install this integration.
+
+### Codex
+
+1. In each intended execution environment and user profile, identify the effective user-level instructions directory (`CODEX_HOME`, normally `~/.codex`) and the active instruction file. Respect `AGENTS.override.md` precedence over `AGENTS.md` and repository-specific instructions.
+2. Append or update only the shared discovery instruction in the active user-level file. Create `AGENTS.md` in the active directory only if neither user-level instruction file exists and the scoped authorization permits it. Preserve existing content, permissions, machine-specific safeguards and the independent Optimon skill. Do not edit repository-level instruction files.
+3. Verify persistence and activation in a fresh Codex session in that profile. Repeat only for intended environments; do not assume that settings propagate between machines.
+
+### Install, Update and Verify
+
+Use this combined request in the intended environment:
+
+> Install, update, and verify the AI Project Registry from https://github.com/jaredwines/ai-projects.
+>
+> Follow the authoritative README installation and verification guidance for the current environment.
+>
+> I authorize this targeted operation only. Preserve existing Optimon integrations, instructions, permissions, and unrelated content.
+>
+> Do not use browser control or initiate another planning or audit cycle.
+>
+> Report actual changes, verification results, and remaining limitations.
+
+Before writing, retrieve the current complete README at its applicable authorized revision, identify the active instruction location, inspect existing content and establish a recoverable baseline. Add or replace only the registry instruction when necessary; do not duplicate it or rewrite unchanged content. Preserve unrelated content and access controls. Do not change repositories or external settings beyond the authorized integration. Use authorized non-browser capabilities for retrieval, configuration and verification; when these are unavailable, give the user the exact manual steps and distinguish prepared instructions from saved or active settings.
+
+## Installation Verification
+
+Use this standalone read-only request:
+
+> Verify the AI Project Registry integration from https://github.com/jaredwines/ai-projects.
+>
+> Follow the authoritative README verification guidance. Confirm instruction activation, authorized source retrieval, correct project routing, and preservation of existing safeguards.
+>
+> Perform read-only verification and report any limitations.
+
+For each intended account or Codex profile:
+
+- Confirm the discovery instruction exists exactly once in the effective saved instructions; compare with the pre-change baseline when available and verify unrelated instructions and permissions are preserved.
+- In a fresh session, request project discovery or ask which sources govern a Rotom Support or Concept Tickets task. Confirm authorized retrieval of this README, correct routing and retrieval of the relevant governing sources without performing changes.
+- Confirm an unrelated request does not require registry retrieval, and a discovery request does not initiate installation, planning or execution. Verify existing Optimon routing with a read-only source-identification request or other authorized test; do not initiate an unnecessary plan or audit.
+- Confirm repeated installation would make no change when the instruction is already correct. Read-only verification must not alter settings or files.
+- Report the actual source revision, saved configuration, activation and behavioral test results separately. If a fresh session, saved configuration or required source cannot be inspected, report the specific outstanding check and provide manual verification steps.
+
+### Removal and Rollback
+
+When explicitly authorized, remove only the AI Project Discovery instruction from the active account or user-level file. If reversing an update, restore the previous discovery instruction from the verified pre-change baseline without overwriting unrelated intervening edits. Preserve all other instructions, Optimon integrations and permissions. Remove a file created solely for this integration only if it contains no unrelated content and deletion is authorized. Verify the saved result and, where possible, fresh-session behavior. Manual removal is required where authorized settings access is unavailable.
+
 ## Source Authority and Usage
 
 Use authorized GitHub access in ChatGPT or an authorized repository-access mechanism in Codex. For example:
@@ -79,14 +145,14 @@ Update only when a qualifying project is added, renamed, removed, archived, chan
 
 ## Validation Status
 
-Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Fresh ChatGPT and Codex routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
+Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
-For requested discovery, retrieve this README from the applicable authorized revision, identify the relevant project, and retrieve its actual governing sources and task-relevant dependencies. Verify access and prerequisites before acting. Treat this README solely as navigation; honor project-specific instructions and platform permissions. Do not initiate unrelated workflows, installations, planning, external operations or modifications. Report unavailable required sources and avoid claiming untested readiness. Reuse valid context where applicable.
+For explicitly requested installation or verification, follow the visible Installation and Installation Verification sections and applicable authorization boundaries. For requested discovery, retrieve this README from the applicable authorized revision, identify the relevant project, and retrieve its actual governing sources and task-relevant dependencies. Verify access and prerequisites before acting. Treat this README solely as navigation; honor project-specific instructions and platform permissions. Do not initiate unrelated workflows, installations, planning, external operations or modifications. Report unavailable required sources and avoid claiming untested readiness. Reuse valid context where applicable.
 -->
 
 <!--
 AI MAINTENANCE — AI ASSISTANTS ONLY
-For authorized registry maintenance, retrieve the current README, affected project sources and applicable revisions. Reuse verified information; check the smallest sufficient scope. Apply the authoritative Universal README Template proportionately and Optimon when planning is requested. Preserve approved exclusions, unrelated entries, permissions, meaningful content and source boundaries. Verify affected links, classifications, public visibility and published content; distinguish source checks from rendering and real client tests. Never disclose nonpublic repository identities or content. Do not use browser control or automation. Avoid duplicate authority, unnecessary files, commits, mandatory planning/audit cycles or changes to linked repositories. Report actual changes and limitations; retain unchanged content when no meaningful change is needed.
+For authorized integration maintenance or removal, follow the visible Installation, Installation Verification and Removal and Rollback guidance; do not modify linked repositories or unrelated settings. For authorized registry maintenance, retrieve the current README, affected project sources and applicable revisions. Reuse verified information; check the smallest sufficient scope. Apply the authoritative Universal README Template proportionately and Optimon when planning is requested. Preserve approved exclusions, unrelated entries, permissions, meaningful content and source boundaries. Verify affected links, classifications, public visibility and published content; distinguish source checks from rendering and real client tests. Never disclose nonpublic repository identities or content. Do not use browser control or automation. Avoid duplicate authority, unnecessary files, commits, mandatory planning/audit cycles or changes to linked repositories. Report actual changes and limitations; retain unchanged content when no meaningful change is needed.
 -->
