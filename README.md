@@ -32,6 +32,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | --- | --- | --- | --- |
 | [Project Source Framework](https://github.com/jaredwines/project-source-framework) | GitHub-backed source management for ChatGPT Projects | Candidate | [Framework README](https://github.com/jaredwines/project-source-framework) and [source workflow](https://github.com/jaredwines/project-source-framework/blob/main/project-source-workflow.md) |
 | [Universal README Template](https://github.com/jaredwines/universal-readme-template) | Reusable documentation template | Unarchived | [README template](https://github.com/jaredwines/universal-readme-template/blob/main/readme-template.md) |
+| [Universal Codex Integration Template](https://github.com/jaredwines/universal-codex-integration-template) | Optional standard for creating, maintaining and verifying native Codex skills and AGENTS.md instructions | Candidate (documentation-only) | [Codex integration template](https://github.com/jaredwines/universal-codex-integration-template/blob/main/codex-integration-template.md) |
 
 ### AI Projects
 
@@ -165,7 +166,7 @@ Update only when a qualifying project is added, renamed, removed, archived, chan
 
 ## Validation Status
 
-Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
+Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
