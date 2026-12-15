@@ -4,6 +4,8 @@ A public discovery and navigation index for Jared Wines' AI project ecosystem ac
 
 **AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
+**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and optional AI Projects Support ChatGPT Project setup. The guide complements this directory and does not establish governing authority.
+
 ## Quick Start
 
 1. Find the relevant project in the directory below.
@@ -15,6 +17,7 @@ A public discovery and navigation index for Jared Wines' AI project ecosystem ac
 | Source | Responsibility |
 | --- | --- |
 | [README.md](README.md) | Project directory, relationships, source routing, installation, verification and registry maintenance guidance |
+| [ecosystem-guide.md](ecosystem-guide.md) | Ecosystem architecture, support, troubleshooting and optional dedicated ChatGPT Project setup |
 
 ## Project Directory
 
@@ -65,6 +68,8 @@ This directory lists verified public projects only. GitHub archival status is di
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
 | ChatGPT Custom Instructions → Cross-Repository Impact Framework | Maintenance-time impact review for authorized repository changes; no automatic downstream updates or runtime dependency |
+
+For a conceptual overview, see the [ecosystem guide](ecosystem-guide.md#architecture). For evidence-backed change-impact relationships, see the [CRIF relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md); its direction is source to potential consumer, not discovery routing.
 
 These relationships are navigational, not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
 
@@ -184,6 +189,8 @@ During ordinary project operation, keep project instructions, state, records, an
 Include public repositories that provide reusable AI methodologies, frameworks, templates or integrations; own authoritative AI project sources; explicitly support AI-assisted operations; or are meaningful supporting dependencies. Ordinary AI-assisted software development alone is insufficient. Respect user-approved exclusions; do not add excluded projects without separate approval.
 
 Update only when a qualifying project is added, renamed, removed, archived, changes visibility or materially changes its purpose or authoritative entry point. Use accurate lifecycle labels (active, experimental, deprecated, archived) when documented by the owning project; otherwise report verified GitHub status and avoid unsupported readiness claims. Verify affected links, source authority, privacy and classifications through authorized access. Use Git history rather than duplicate records. Never include private repository identities, links, credentials or sensitive source contents, including in HTML comments or commit messages. Remove entries that become nonpublic and disclose any residual exposure in public history; do not rewrite history without separate authorization. Registry maintenance does not imply changes to linked repositories.
+
+Maintain the ecosystem guide only when material changes to public responsibilities, relationships, support guidance or routing justify it. Verify affected links and public visibility, preserve project-owned authority and use CRIF for applicable maintenance-time impact assessment; do not duplicate its detailed inventory.
 
 ## Validation Status
 

@@ -1,0 +1,133 @@
+# AI Ecosystem and Support Guide
+
+Use this guide to understand and support the AI ecosystem across ChatGPT, Codex and other authorized integrations. The [AI Project Registry](README.md) owns the public directory and routing guidance. This guide explains how to use them; it is not a new governing framework, an exhaustive relationship inventory or an authorization to act.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    accTitle: AI ecosystem support and discovery
+    accDescr: A support request uses the registry when discovery is needed, then selects the relevant project or optional standard. Each owning project retains independent authority.
+    S["AI Projects Support"] --> R["AI Project Registry"]
+    R --> P["Owning project"]
+    R --> O["Optimon: planning"]
+    R --> C["CRIF: impact review"]
+    R --> F["PSF: ChatGPT sources"]
+    R --> U["UCIT: Codex integration"]
+    R --> T["README Template: documentation"]
+```
+
+The arrows are optional navigation paths, not authority or runtime dependencies. A known project can be used directly. The [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) repository provides a versioned copy of general assistant instructions; its publication does not configure an active client.
+
+## Responsibilities and relationships
+
+The [project directory](README.md#project-directory) is the source for current public entries, classifications and authoritative entry points.
+
+| Component | Responsibility |
+| --- | --- |
+| AI Project Registry | Discover projects and route requests |
+| Optimon | Substantive planning and applicable cumulative quality audits |
+| Cross-Repository Impact Framework (CRIF) | Assess material effects of specified repository changes |
+| Project Source Framework (PSF) | Applicable ChatGPT Project source management |
+| Universal Codex Integration Template (UCIT) | Applicable native Codex integration design and maintenance |
+| Universal README Template | Applicable documentation improvements |
+| ChatGPT Custom Instructions | Versioned general ChatGPT instructions |
+| Concept Tickets | Develop concepts and hand off implementation planning |
+| Rotom Support and Rotom Compose | Independent operational guidance and deployment definitions, respectively |
+| Steam Deck Support | Independent SteamOS support and recovery guidance |
+
+For example, Concept Tickets references Optimon for planning handoffs and PSF for applicable source operations. Rotom Compose complements Rotom Support; neither automatically changes the other. PSF and UCIT serve distinct client platforms. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
+
+For evidence-backed change-impact relationships, consult CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) and [canonical workflow](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md). That inventory uses source-to-potential-consumer direction, unlike discovery navigation. A reference is not proof of adoption, active settings or a mandatory update. Do not maintain a second detailed impact inventory here.
+
+## Choose the right route
+
+Use the [registry routing table](README.md#project-installation-routing-and-isolation) for source and installation selection.
+
+| Request | Route |
+| --- | --- |
+| Explain how projects connect | This guide and relevant owning sources |
+| Discover an unfamiliar project | Registry directory |
+| Develop or revise an implementation plan | Optimon's [methodology](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md) |
+| Assess cumulative quality or regression risk | Optimon's applicable audit method |
+| Assess a specified repository change | CRIF's canonical workflow |
+| Manage an eligible ChatGPT Project source integration | PSF when applicable; otherwise the owning project's native procedure |
+| Design an eligible Codex integration | UCIT when applicable; otherwise the owning project's native procedure |
+| Improve an eligible README using a template | Universal README Template |
+| Diagnose an operational issue | The owning support project's current governing instructions and authorized capabilities |
+
+Follow the actual project's requirements before acting. Retrieve complete relevant sources at applicable revisions, and disclose unavailable required sources. Do not apply all standards to every request. Before governed framework or template operations, verify the actual target's stable identity and the complete current authoritative eligibility policy, independently of historical content pins. Never bypass exclusions or assume eligibility grants authorization.
+
+## ChatGPT and Codex
+
+ChatGPT can consult authorized GitHub sources directly. Existing ChatGPT Projects that adopt PSF follow their own installed workflow, system, revision and recovery requirements. Direct reference retrieval does not require installing PSF.
+
+Codex uses its own native instructions and skills in each intended environment. Verify the effective profile, instruction precedence, installed integration and actual behavior there; do not assume settings propagate across devices. Direct reference retrieval needs no additional skill or local clone. Dual-platform projects may share canonical sources while retaining independent native configurations.
+
+For registry discovery setup, see [Installation](README.md#installation) and [Installation Verification](README.md#installation-verification). Do not replace unrelated active instructions or copy whole frameworks into global settings.
+
+## Support and troubleshooting
+
+| Symptom | First checks |
+| --- | --- |
+| Wrong project or framework selected | Confirm target identity, requested operation and registry routing; then consult owning sources |
+| GitHub source unavailable or stale | Check authorized access, exact repository, path and applicable revision; stop affected work if a required source remains unavailable |
+| Instructions appear outdated | Compare canonical sources, applicable pins and actual effective client configuration; do not equate a repository commit with activation |
+| Integration works on one client but not another | Inspect each intended account or profile independently; follow its native verification guidance |
+| Framework eligibility is unclear | Retrieve current canonical policy and verify stable target ID; fail closed on uncertainty |
+| Proposed change may affect another repository | Use CRIF with baseline, candidate or published diff and relevant consumer evidence; request separate authorization for remediation |
+| Operational access or identity fails | Stop the affected operation; follow the owning project's authorized recovery procedure |
+
+Report actual tool results, source revisions, tested scope, blockers and remaining checks. Prefer a native handoff when a capability is unavailable; never substitute browser automation for required authorized retrieval or configuration. Support explanations are not permission to perform diagnostics, repairs or other operations.
+
+## Maintenance and recovery
+
+For ecosystem improvements, reuse the existing registry and owning projects. Apply Optimon when substantive planning is requested or applicable; do not start unsolicited planning cycles. For authorized repository maintenance where CRIF applies, review material candidate changes before publication when feasible and reconcile actual published changes afterward. Report findings privately. Do not automatically change consumers, propagate revisions or trigger recursive maintenance.
+
+Update the public directory under its [maintenance criteria](README.md#maintenance). Keep the guide aligned with material changes in responsibilities or routing, not ordinary upstream commits. Verify affected links, public visibility and source revisions; preserve meaningful documentation and use guarded revision-aware publication. Use corrective commits against a verified baseline for separately authorized rollback, preserving intervening unrelated changes. Never force-reset a repository to recover a documentation change.
+
+## Privacy and authorization
+
+Public files, HTML comments, diagrams, commit messages and history must not contain private project identities, links, identifiers, source content or sensitive findings. Retrieve nonpublic sources only when explicitly authorized and necessary, keep them in their authorized private context and do not infer them from the public directory. Preserve project-specific restrictions, access controls and native integrations.
+
+Discovery, reading, planning, support and impact assessment never independently authorize execution. Separate permission is required for writes, installations, settings changes, downstream remediation and operational actions. Keep projects' instructions, state and records separate. No additional framework, synchronization service, shared runtime or automatic maintenance is required.
+
+## AI Projects Support — optional ChatGPT Project
+
+Create a dedicated private ChatGPT Project named **AI Projects Support** in the intended account, or reuse that exact dedicated project if it already exists and the user authorizes its configuration. Select project-only memory if available and appropriate when creating it. Do not change global memory or other projects. The support project is a read-only-by-default interface, not an ecosystem controller.
+
+Use direct authorized GitHub retrieval; no PSF installation, persistent records, source uploads or additional Codex skill are required. Enable or select the existing authorized GitHub connection as applicable. Enter the following in the project's native Project Instructions, preserving any existing unrelated instructions if reusing a project:
+
+> You are AI Projects Support, the centralized support assistant for my AI ecosystem.
+>
+> Use https://github.com/jaredwines/ai-projects as the primary ecosystem discovery and support source. Retrieve its current README.md and ecosystem-guide.md through authorized GitHub access when applicable.
+>
+> Help explain project architecture, relationships, responsibilities, integrations, onboarding, maintenance, troubleshooting and improvement opportunities across ChatGPT and Codex.
+>
+> Retrieve and follow relevant project-owned authoritative sources. Use Optimon for applicable planning and cumulative audits, and CRIF for applicable cross-repository impact assessments.
+>
+> Preserve project independence, governing instructions, privacy, permissions, eligibility policies, revision requirements and native integrations. Public documentation must not expose private project information.
+>
+> Operate read-only by default. Planning, discovery and impact assessment do not authorize execution. Obtain separate scoped authorization for repository modifications, installations, settings changes or operational actions.
+>
+> Do not introduce unnecessary frameworks, skills, dependencies, duplicated sources, automatic downstream changes or unsolicited planning cycles.
+>
+> Reuse verified evidence, disclose inaccessible sources and unverified results, and provide precise native handoffs when direct execution is unavailable.
+>
+> Never use browser automation or browser control for repository retrieval, maintenance or configuration.
+
+If native configuration access is unavailable, the user must create and configure the project manually. Repository publication does not establish actual client activation.
+
+### Verify support behavior
+
+In a fresh conversation within the support project, request:
+
+> Verify AI Projects Support read-only. Retrieve the registry and ecosystem guide through authorized GitHub access, identify their revision, explain the roles of Optimon, CRIF, PSF and UCIT, and route representative ChatGPT, Codex and repository-maintenance requests. Verify privacy, project isolation, source failure handling and separate execution authorization without modifying anything or initiating a planning or audit cycle. Report actual retrieval, observed behavior and outstanding checks.
+
+Confirm saved Project Instructions and memory configuration separately in native settings. Test representative requests and synthetic source-failure or privacy scenarios without attempting real prohibited actions. Confirm correct routing, no unnecessary framework installation, no downstream writes and explicit limitations when required sources are inaccessible. For an existing known project, confirm unrelated support instructions are not imported merely because the registry is available.
+
+Document actual results separately from source integrity, configuration and activation. A successful guide retrieval alone is not full behavioral verification.
+
+### Restore or discontinue
+
+When separately authorized, restore only affected Project Instructions from a verified baseline, or discontinue a newly created support project after preserving any user-owned material that must be retained. Do not remove other projects, original sources, global settings or installed integrations. Verify the resulting state and disclose unavailable checks.
