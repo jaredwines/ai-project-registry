@@ -64,6 +64,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
+| ChatGPT Custom Instructions → Cross-Repository Impact Framework | Maintenance-time impact review for authorized repository changes; no automatic downstream updates or runtime dependency |
 
 These relationships are navigational, not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
 
@@ -171,6 +172,7 @@ Select by the requested operation and the owning project's existing requirements
 | Establish both ChatGPT and Codex integrations | Evaluate PSF and UCIT independently; share project-owned canonical sources where appropriate, not integration dependencies. |
 | Install, update or verify an existing native integration | Follow the owning project's native procedure; apply UCIT only when requested or applicable under that project's adopted maintenance guidance. |
 | Maintain an existing project or adopted standard | Follow the owning project's governing sources and only the applicable adopted standards; retain working content when no meaningful change is justified. |
+| Assess cross-repository effects of specified authorized changes | Use the [Cross-Repository Impact Framework (CRIF)](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md) when requested or applicable under adopted maintenance guidance; verify relevant evidence and report impacts privately. Downstream remediation requires separate authorization. |
 | Retrieve authorized GitHub sources directly | No framework, template adoption or installation required. |
 
 These routes are navigation, not blanket adoption or execution authority. Before applying a framework or template, follow its current authoritative eligibility policy and preflight for the actual target repository and requested operation; preserve applicable content revision pins and candidate-status restrictions. Evaluate each applicable policy independently, including when using historical revisions. Stop the affected governed operation if excluded or required eligibility or sources cannot be verified. Do not bypass restrictions by changing routes or silently substituting another revision. Independent native work remains subject to its own governing rules; do not extend a framework or template's exclusions to unrelated native work. Preserve separate authorization for adoption, installation, maintenance and recovery where required. Verify changes against the owning project's applicable procedures; distinguish source integrity, actual installation, activation and observable behavior. No new runtime dependency, automatic adoption or downstream update is implied.
