@@ -52,6 +52,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
 | [Rotom Compose](https://github.com/jaredwines/rotom-compose) | Versioned non-secret deployment definitions | Unarchived | [Repository README](https://github.com/jaredwines/rotom-compose) and applicable Rotom Support procedures |
+| [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) | Versioned copy of general ChatGPT custom instructions and onboarding guidance | Unarchived | [Custom instructions](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/custom-instructions.md) and [repository README](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/README.md) |
 
 ## Project Relationships
 
@@ -61,6 +62,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Concept Tickets → Project Source Framework | Project source configuration and maintenance |
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
+| ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
 
 These relationships are navigational, not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
 
@@ -182,7 +184,7 @@ Update only when a qualifying project is added, renamed, removed, archived, chan
 
 ## Validation Status
 
-Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
+Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. A ninth public entry, ChatGPT Custom Instructions, was verified and added on December 15, 2026; repository source inspection does not verify saved ChatGPT settings or activation. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
