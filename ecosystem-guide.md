@@ -58,7 +58,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning and PSF for source management. PSF optionally references the Universal README Template; Optimon optionally references UCIT. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance respectively. Rotom Compose references Rotom Support for operational guidance.
+    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration.
     CT["Concept Tickets"]
     O["Optimon"]
     PSF["PSF"]
@@ -71,21 +71,30 @@ flowchart TD
     RS["Rotom Support"]
 
     CT -->|Planning handoff| O
-    CT -->|Source management| PSF
+    CT -->|Applicable source management| PSF
     PSF -->|Optional documentation template| URT
+
     O -->|Optional Codex integration template| UCIT
+    UCIT -->|Integration planning| O
 
     CI -->|Planning guidance| O
     CI -->|Project discovery| APR
     CI -->|Change-impact review| CRIF
     CI -->|Diagnostic guidance| RS
 
+    APR -->|Maintenance impact review| CRIF
+    CRIF -->|Optional discovery| APR
+    CRIF -->|Applicable substantive planning| O
+
     RC -->|Operational guidance| RS
+    RS -->|Reviewed deployment configuration| RC
 ```
 
-**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. Steam Deck Support is included in the overview as an independent support project; no additional relationship is implied.
+**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. Steam Deck Support is included in the overview as an independent support project; no additional relationship is implied.
 
-The [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) repository provides a versioned copy of general assistant instructions; its publication does not configure an active client. CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) instead uses source-to-potential-consumer direction for change-impact assessment. Consult that inventory and the owning sources for detailed evidence rather than duplicating it in the diagrams.
+**Repository relationships and environment integrations:** These diagrams describe public repository references, not a particular ChatGPT account, Codex workspace, machine or installed configuration. ChatGPT Custom Instructions is a [versioned source](https://github.com/jaredwines/chatgpt-custom-instructions) for general ChatGPT instructions, not a controller of Codex workspaces; publication does not activate client settings. An authorized Codex environment may use Optimon for planning and an owning project's sources for implementation independently, through its applicable native skills, instructions or direct authorized retrieval. PSF applies exclusively to ChatGPT Project source management; UCIT is an optional standard for native Codex integration design and maintenance, not an installation or runtime dependency. Actual installation, activation, access and behavior require separate verification.
+
+CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) instead uses source-to-potential-consumer direction for change-impact assessment. Consult that inventory and the owning sources for detailed evidence rather than duplicating it in the diagrams. Apply CRIF for applicable authorized repository maintenance; Optimon applies to substantive planning, not automatically to every impact review.
 
 Keep both views aligned with material changes to the public directory or the depicted relationships under the maintenance guidance below. Verify public visibility and owning-source evidence before changing a diagram; do not update it for ordinary upstream commits or introduce automated downstream changes.
 

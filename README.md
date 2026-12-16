@@ -66,12 +66,13 @@ This directory lists verified public projects only. GitHub archival status is di
 | Concept Tickets → Project Source Framework | Project source configuration and maintenance |
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
+| Rotom Support → Rotom Compose | References reviewed, version-controlled deployment configuration; does not grant permission or trigger deployment |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
 | ChatGPT Custom Instructions → Cross-Repository Impact Framework | Maintenance-time impact review for authorized repository changes; no automatic downstream updates or runtime dependency |
 
-For a conceptual overview, see the [ecosystem guide](ecosystem-guide.md#architecture). For evidence-backed change-impact relationships, see the [CRIF relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md); its direction is source to potential consumer, not discovery routing.
+This table highlights selected examples. For the public ecosystem overview and additional selected relationships, see the [ecosystem guide](ecosystem-guide.md#architecture). For evidence-backed change-impact relationships, see the [CRIF relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md); its direction is source to potential consumer, not discovery routing.
 
-These relationships are navigational, not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
+These documented references and navigation paths are not an instruction hierarchy. The registry requires no framework installation, synchronization service or runtime dependency.
 
 ## Installation
 
