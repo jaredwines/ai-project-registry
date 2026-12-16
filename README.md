@@ -48,6 +48,7 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
+| [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support) | Independent AI-assisted infrastructure support coordination with a standalone native Codex skill | Unarchived | [Project system](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md) and [repository README](https://github.com/jaredwines/home-infrastructure-support) |
 | [Rotom Support](https://github.com/jaredwines/rotom-support) | Infrastructure support, maintenance and recovery guidance | Unarchived | [Support portal](https://support.rotom.casa), [runbook index](https://github.com/jaredwines/rotom-support/blob/main/runbook/01-Rotom-Server-Inventory.md) and [maintenance contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/00-Rotom-Change-Log.md) |
 | [Steam Deck Support](https://github.com/jaredwines/steamdeck-support) | SteamOS support, diagnostics and recovery | Unarchived | [Runbook index](https://github.com/jaredwines/steamdeck-support/blob/main/runbooks/index.md) and applicable local agent instructions |
 
@@ -65,8 +66,11 @@ This directory lists verified public projects only. GitHub archival status is di
 | Concept Tickets → Optimon | Implementation planning handoff; publication is not implementation authorization |
 | Concept Tickets → Project Source Framework | Project source configuration and maintenance |
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
+| Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
+| Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
 | Rotom Support → Rotom Compose | References reviewed, version-controlled deployment configuration; does not grant permission or trigger deployment |
+| ChatGPT Custom Instructions → Home Infrastructure Support | Public governing source for applicable infrastructure routing; no active settings or diagnostic access implied |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
 | ChatGPT Custom Instructions → Cross-Repository Impact Framework | Maintenance-time impact review for authorized repository changes; no automatic downstream updates or runtime dependency |
 
@@ -195,7 +199,7 @@ Maintain the ecosystem guide only when material changes to public responsibiliti
 
 ## Validation Status
 
-Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. A ninth public entry, ChatGPT Custom Instructions, was verified and added on December 15, 2026; repository source inspection does not verify saved ChatGPT settings or activation. A tenth public entry, the Cross-Repository Impact Framework, was verified and added on December 15, 2026; it is a documentation-only candidate, not a validated runtime integration. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
+Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. A ninth public entry, ChatGPT Custom Instructions, was verified and added on December 15, 2026; repository source inspection does not verify saved ChatGPT settings or activation. A tenth public entry, the Cross-Repository Impact Framework, was verified and added on December 15, 2026; it is a documentation-only candidate, not a validated runtime integration. An eleventh public entry, Home Infrastructure Support, was verified and added on December 16, 2026 following its public visibility transition; published source verification does not establish native skill activation or infrastructure access. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY

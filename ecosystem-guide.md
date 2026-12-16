@@ -11,7 +11,7 @@ The two views below complement the public directory: the first shows its complet
 ```mermaid
 flowchart TD
     accTitle: Public AI ecosystem overview
-    accDescr: APR lists ten independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets; operational support contains Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
+    accDescr: APR lists eleven independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets; operational support contains Home Infrastructure Support, Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
     APR["AI Project Registry (APR)"]
 
     subgraph M["Methodologies"]
@@ -34,6 +34,7 @@ flowchart TD
 
     subgraph S["Operational Support"]
         direction TB
+        HIS["Home Infrastructure Support"]
         RS["Rotom Support"]
         SDS["Steam Deck Support"]
     end
@@ -58,7 +59,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration.
+    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review.
     CT["Concept Tickets"]
     O["Optimon"]
     PSF["PSF"]
@@ -69,6 +70,8 @@ flowchart TD
     CRIF["CRIF"]
     RC["Rotom Compose"]
     RS["Rotom Support"]
+    HIS["Home Infrastructure Support"]
+    SDS["Steam Deck Support"]
 
     CT -->|Planning handoff| O
     CT -->|Applicable source management| PSF
@@ -88,9 +91,16 @@ flowchart TD
 
     RC -->|Operational guidance| RS
     RS -->|Reviewed deployment configuration| RC
+
+    CI -->|Infrastructure routing| HIS
+    HIS -->|Planning methodology| O
+    HIS -->|Operational procedures| RS
+    HIS -->|Steam Deck procedures| SDS
+    HIS -->|Configuration reference| RC
+    HIS -->|Maintenance impact review| CRIF
 ```
 
-**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. Steam Deck Support is included in the overview as an independent support project; no additional relationship is implied.
+**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. HIS coordinates infrastructure support without replacing independent Rotom Support and Steam Deck Support operational authority.
 
 **Repository relationships and environment integrations:** These diagrams describe public repository references, not a particular ChatGPT account, Codex workspace, machine or installed configuration. ChatGPT Custom Instructions is a [versioned source](https://github.com/jaredwines/chatgpt-custom-instructions) for general ChatGPT instructions, not a controller of Codex workspaces; publication does not activate client settings. An authorized Codex environment may use Optimon for planning and an owning project's sources for implementation independently, through its applicable native skills, instructions or direct authorized retrieval. PSF applies exclusively to ChatGPT Project source management; UCIT is an optional standard for native Codex integration design and maintenance, not an installation or runtime dependency. Actual installation, activation, access and behavior require separate verification.
 
@@ -112,10 +122,11 @@ The [project directory](README.md#project-directory) is the source for current p
 | Universal README Template | Applicable documentation improvements |
 | ChatGPT Custom Instructions | Versioned general ChatGPT instructions |
 | Concept Tickets | Develop concepts and hand off implementation planning |
+| Home Infrastructure Support (HIS) | Coordinates applicable infrastructure planning and support; native Codex skill and reference-only ChatGPT use; owning projects retain operational authority |
 | Rotom Support and Rotom Compose | Independent operational guidance and deployment definitions, respectively |
 | Steam Deck Support | Independent SteamOS support and recovery guidance |
 
-For example, Concept Tickets references Optimon for planning handoffs and PSF for applicable source operations. Rotom Compose complements Rotom Support; neither automatically changes the other. PSF and UCIT serve distinct client platforms. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
+For example, Concept Tickets references Optimon for planning handoffs and PSF for applicable source operations. HIS references Optimon for substantive planning and routes infrastructure work to the applicable owning project; it grants no access and does not replace native procedures. Rotom Compose complements Rotom Support; neither automatically changes the other. PSF and UCIT serve distinct client platforms. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
 
 For evidence-backed change-impact relationships, consult CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) and [canonical workflow](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md). That inventory uses source-to-potential-consumer direction, unlike discovery navigation. A reference is not proof of adoption, active settings or a mandatory update. Do not maintain a second detailed impact inventory here.
 
@@ -133,7 +144,7 @@ Use the [registry routing table](README.md#project-installation-routing-and-isol
 | Manage an eligible ChatGPT Project source integration | PSF when applicable; otherwise the owning project's native procedure |
 | Design an eligible Codex integration | UCIT when applicable; otherwise the owning project's native procedure |
 | Improve an eligible README using a template | Universal README Template |
-| Diagnose an operational issue | The owning support project's current governing instructions and authorized capabilities |
+| Diagnose an operational issue | For applicable home infrastructure work, consult [HIS](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md) for routing and the owning support project's current governing instructions and authorized capabilities |
 
 Follow the actual project's requirements before acting. Retrieve complete relevant sources at applicable revisions, and disclose unavailable required sources. Do not apply all standards to every request. Before governed framework or template operations, verify the actual target's stable identity and the complete current authoritative eligibility policy, independently of historical content pins. Never bypass exclusions or assume eligibility grants authorization.
 
