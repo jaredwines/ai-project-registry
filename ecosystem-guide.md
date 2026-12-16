@@ -1,6 +1,6 @@
 # AI Ecosystem and Support Guide
 
-Use this guide to understand and support the AI ecosystem across ChatGPT, Codex and other authorized integrations. The [AI Project Registry](README.md) owns the public directory and routing guidance. This guide explains how to use them; it is not a new governing framework, an exhaustive relationship inventory or an authorization to act.
+Use this guide to understand and support the AI ecosystem across ChatGPT, Codex and other authorized integrations. The [AI Project Registry (APR)](README.md) owns the public directory and routing guidance. This guide explains how to use them; it is not a new governing framework, an exhaustive relationship inventory or an authorization to act.
 
 ## Architecture
 
@@ -8,7 +8,7 @@ Use this guide to understand and support the AI ecosystem across ChatGPT, Codex 
 flowchart TD
     accTitle: AI ecosystem support and discovery
     accDescr: A support request uses the registry when discovery is needed, then selects the relevant project or optional standard. Each owning project retains independent authority.
-    S["AI Projects Support"] --> R["AI Project Registry"]
+    S["AI Projects Support"] --> R["AI Project Registry (APR)"]
     R --> P["Owning project"]
     R --> O["Optimon: planning"]
     R --> C["CRIF: impact review"]
@@ -25,7 +25,7 @@ The [project directory](README.md#project-directory) is the source for current p
 
 | Component | Responsibility |
 | --- | --- |
-| AI Project Registry | Discover projects and route requests |
+| AI Project Registry (APR) | Discover projects and route requests |
 | Optimon | Substantive planning and applicable cumulative quality audits |
 | Cross-Repository Impact Framework (CRIF) | Assess material effects of specified repository changes |
 | Project Source Framework (PSF) | Applicable ChatGPT Project source management |
@@ -100,7 +100,7 @@ Use direct authorized GitHub retrieval; no PSF installation, persistent records,
 
 > You are AI Projects Support, the centralized support assistant for my AI ecosystem.
 >
-> Use https://github.com/jaredwines/ai-projects as the primary ecosystem discovery and support source. Retrieve its current README.md and ecosystem-guide.md through authorized GitHub access when applicable.
+> Use https://github.com/jaredwines/ai-project-registry as the AI Project Registry (APR) and primary ecosystem discovery and support source. Retrieve its current README.md and ecosystem-guide.md through authorized GitHub access when applicable.
 >
 > Help explain project architecture, relationships, responsibilities, integrations, onboarding, maintenance, troubleshooting and improvement opportunities across ChatGPT and Codex.
 >

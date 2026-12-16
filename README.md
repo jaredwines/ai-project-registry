@@ -1,6 +1,6 @@
 # AI Project Registry
 
-A public discovery and navigation index for Jared Wines' AI project ecosystem across ChatGPT, Codex, and other authorized AI integrations. Each listed project remains independent. This registry is not a governing framework and grants no access or execution authority.
+The AI Project Registry (APR) is a public discovery and navigation index for Jared Wines' AI project ecosystem across ChatGPT, Codex, and other authorized AI integrations. Each listed project remains independent. This registry is not a governing framework and grants no access or execution authority.
 
 **AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
@@ -83,7 +83,7 @@ Use the same instruction in both ChatGPT and Codex:
 
 > **AI Project Discovery**
 >
-> When project discovery or routing is relevant, use https://github.com/jaredwines/ai-projects as the AI Project Registry. Retrieve its authoritative README through authorized access and follow the relevant project's governing sources.
+> When project discovery or routing is relevant, use https://github.com/jaredwines/ai-project-registry as the AI Project Registry (APR). Retrieve its authoritative README through authorized access and follow the relevant project's governing sources.
 >
 > Respect existing instructions, permissions, and safeguards. Registry discovery does not authorize execution. Avoid unnecessary retrieval and disclose unavailable required sources.
 
@@ -105,7 +105,7 @@ This section is the canonical text for the installed discovery instruction. Upda
 
 Use this combined request in the intended environment:
 
-> Install, update, and verify the AI Project Registry from https://github.com/jaredwines/ai-projects.
+> Install, update, and verify the AI Project Registry (APR) from https://github.com/jaredwines/ai-project-registry.
 >
 > Follow the authoritative README installation and verification guidance for the current environment.
 >
@@ -121,7 +121,7 @@ Before writing, retrieve the current complete README at its applicable authorize
 
 Use this standalone read-only request:
 
-> Verify the AI Project Registry integration from https://github.com/jaredwines/ai-projects.
+> Verify the AI Project Registry (APR) integration from https://github.com/jaredwines/ai-project-registry.
 >
 > Follow the authoritative README verification guidance. Confirm instruction activation, authorized source retrieval, correct project routing, and preservation of existing safeguards.
 >
@@ -144,7 +144,7 @@ When explicitly authorized, remove only the AI Project Discovery instruction fro
 
 Use authorized GitHub access in ChatGPT or an authorized repository-access mechanism in Codex. For example:
 
-> Use https://github.com/jaredwines/ai-projects to find the relevant project for my request. Retrieve its applicable governing sources and follow its existing requirements, permissions and safeguards.
+> Use https://github.com/jaredwines/ai-project-registry to find the relevant project for my request. Retrieve its applicable governing sources and follow its existing requirements, permissions and safeguards.
 
 Preserve higher-priority and project-specific instructions. Resolve inaccessible required sources before acting on them. Use Optimon for applicable planning requests, the Universal README Template for applicable README work, and the Universal Codex Integration Template (UCIT) for applicable native Codex integration design and maintenance, according to their authoritative rules and existing authorization. Select the applicable route below; do not retrieve or apply every standard by default. For work outside the public directory, use a source explicitly provided and authorized by the user; do not infer or disclose nonpublic projects.
 
@@ -152,7 +152,7 @@ Preserve higher-priority and project-specific instructions. Resolve inaccessible
 
 Use the same request to install, update and verify a designated project, while allowing each project to retain its own installation and maintenance procedure:
 
-> Install, update, and verify the designated AI project using https://github.com/jaredwines/ai-projects for discovery when necessary.
+> Install, update, and verify the designated AI project using https://github.com/jaredwines/ai-project-registry for discovery when necessary.
 >
 > Identify the intended project and follow its authoritative installation, update, and verification procedures. Use the Project Source Framework where applicable; otherwise follow the project's native procedure.
 >
