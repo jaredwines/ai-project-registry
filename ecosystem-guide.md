@@ -4,14 +4,14 @@ Use this guide to understand and support the AI ecosystem across ChatGPT, Codex 
 
 ## Architecture
 
-The two views below complement the public directory: the first shows its complete registered public project coverage, and the second illustrates selected documented relationships. AI Projects Support may consult APR when discovery is needed; a known project can be used directly.
+The two views below complement the public directory: the first shows its complete registered public project coverage, and the second illustrates selected documented relationships. AI Ecosystem Hub may consult APR when discovery is needed; a known project can be used directly.
 
 ### Public ecosystem overview
 
 ```mermaid
 flowchart TD
     accTitle: Public AI ecosystem overview
-    accDescr: APR lists eleven independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets; operational support contains Home Infrastructure Support, Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
+    accDescr: APR lists twelve independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets and AI Ecosystem Hub; operational support contains Home Infrastructure Support, Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
     APR["AI Project Registry (APR)"]
 
     subgraph M["Methodologies"]
@@ -30,6 +30,7 @@ flowchart TD
     subgraph P["AI Projects"]
         direction TB
         CT["Concept Tickets"]
+        HUB["AI Ecosystem Hub"]
     end
 
     subgraph S["Operational Support"]
@@ -59,7 +60,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review.
+    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review. AI Ecosystem Hub references APR for discovery, PSF for source management, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
     CT["Concept Tickets"]
     O["Optimon"]
     PSF["PSF"]
@@ -72,6 +73,7 @@ flowchart TD
     RS["Rotom Support"]
     HIS["Home Infrastructure Support"]
     SDS["Steam Deck Support"]
+    HUB["AI Ecosystem Hub"]
 
     CT -->|Planning handoff| O
     CT -->|Applicable source management| PSF
@@ -98,6 +100,12 @@ flowchart TD
     HIS -->|Steam Deck procedures| SDS
     HIS -->|Configuration reference| RC
     HIS -->|Maintenance impact review| CRIF
+
+    HUB -->|Project discovery| APR
+    HUB -->|Source management| PSF
+    HUB -->|Planning methodology| O
+    HUB -->|Change-impact review| CRIF
+    HUB -->|Infrastructure routing| HIS
 ```
 
 **Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. HIS coordinates infrastructure support without replacing independent Rotom Support and Steam Deck Support operational authority.
@@ -122,6 +130,7 @@ The [project directory](README.md#project-directory) is the source for current p
 | Universal README Template | Applicable documentation improvements |
 | ChatGPT Custom Instructions | Versioned general ChatGPT instructions |
 | Concept Tickets | Develop concepts and hand off implementation planning |
+| AI Ecosystem Hub | General-purpose ChatGPT interface for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
 | Home Infrastructure Support (HIS) | Coordinates applicable infrastructure planning and support; native Codex skill and reference-only ChatGPT use; owning projects retain operational authority |
 | Rotom Support and Rotom Compose | Independent operational guidance and deployment definitions, respectively |
 | Steam Deck Support | Independent SteamOS support and recovery guidance |
@@ -182,42 +191,10 @@ Public files, HTML comments, diagrams, commit messages and history must not cont
 
 Discovery, reading, planning, support and impact assessment never independently authorize execution. Separate permission is required for writes, installations, settings changes, downstream remediation and operational actions. Keep projects' instructions, state and records separate. No additional framework, synchronization service, shared runtime or automatic maintenance is required.
 
-## AI Projects Support — optional ChatGPT Project
+## AI Ecosystem Hub — dedicated ChatGPT Project
 
-Create a dedicated private ChatGPT Project named **AI Projects Support** in the intended account, or reuse that exact dedicated project if it already exists and the user authorizes its configuration. Select project-only memory if available and appropriate when creating it. Do not change global memory or other projects. The support project is a read-only-by-default interface, not an ecosystem controller.
+[AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) is the general-purpose ChatGPT assistant for discussing, understanding, integrating and improving the AI ecosystem. It uses APR for on-demand discovery and follows independent project-owned sources. It is read-only by default and grants no operational authority.
 
-Use direct authorized GitHub retrieval; no PSF installation, persistent records, source uploads or additional Codex skill are required. Enable or select the existing authorized GitHub connection as applicable. Enter the following in the project's native Project Instructions, preserving any existing unrelated instructions if reusing a project:
+For installation, native Project Instructions, verification and recovery, follow the [Hub README](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/README.md), [project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and applicable installed PSF workflow. A dedicated private ChatGPT Project and authorized GitHub access are required for native use; repository publication alone does not establish activation.
 
-> You are AI Projects Support, the centralized support assistant for my AI ecosystem.
->
-> Use https://github.com/jaredwines/ai-project-registry as the AI Project Registry (APR) and primary ecosystem discovery and support source. Retrieve its current README.md and ecosystem-guide.md through authorized GitHub access when applicable.
->
-> Help explain project architecture, relationships, responsibilities, integrations, onboarding, maintenance, troubleshooting and improvement opportunities across ChatGPT and Codex.
->
-> Retrieve and follow relevant project-owned authoritative sources. Use Optimon for applicable planning and cumulative audits, and CRIF for applicable cross-repository impact assessments.
->
-> Preserve project independence, governing instructions, privacy, permissions, eligibility policies, revision requirements and native integrations. Public documentation must not expose private project information.
->
-> Operate read-only by default. Planning, discovery and impact assessment do not authorize execution. Obtain separate scoped authorization for repository modifications, installations, settings changes or operational actions.
->
-> Do not introduce unnecessary frameworks, skills, dependencies, duplicated sources, automatic downstream changes or unsolicited planning cycles.
->
-> Reuse verified evidence, disclose inaccessible sources and unverified results, and provide precise native handoffs when direct execution is unavailable.
->
-> Never use browser automation or browser control for repository retrieval, maintenance or configuration.
-
-If native configuration access is unavailable, the user must create and configure the project manually. Repository publication does not establish actual client activation.
-
-### Verify support behavior
-
-In a fresh conversation within the support project, request:
-
-> Verify AI Projects Support read-only. Retrieve the registry and ecosystem guide through authorized GitHub access, identify their revision, explain the roles of Optimon, CRIF, PSF and UCIT, and route representative ChatGPT, Codex and repository-maintenance requests. Verify privacy, project isolation, source failure handling and separate execution authorization without modifying anything or initiating a planning or audit cycle. Report actual retrieval, observed behavior and outstanding checks.
-
-Confirm saved Project Instructions and memory configuration separately in native settings. Test representative requests and synthetic source-failure or privacy scenarios without attempting real prohibited actions. Confirm correct routing, no unnecessary framework installation, no downstream writes and explicit limitations when required sources are inaccessible. For an existing known project, confirm unrelated support instructions are not imported merely because the registry is available.
-
-Document actual results separately from source integrity, configuration and activation. A successful guide retrieval alone is not full behavioral verification.
-
-### Restore or discontinue
-
-When separately authorized, restore only affected Project Instructions from a verified baseline, or discontinue a newly created support project after preserving any user-owned material that must be retained. Do not remove other projects, original sources, global settings or installed integrations. Verify the resulting state and disclose unavailable checks.
+The Hub replaces the earlier optional AI Projects Support setup guidance, not any existing project or global instruction. Preserve existing native settings and user material; changes to an existing ChatGPT Project require separate scoped authorization. Direct reference retrieval through APR remains available without installing or using the Hub.

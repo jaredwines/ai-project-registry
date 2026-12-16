@@ -4,7 +4,7 @@ The AI Project Registry (APR) is a public discovery and navigation index for Jar
 
 **AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
-**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and optional AI Projects Support ChatGPT Project setup. The guide complements this directory and does not establish governing authority. See the [public ecosystem overview and project relationship diagrams](ecosystem-guide.md#architecture) for a visual introduction.
+**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and the dedicated AI Ecosystem Hub ChatGPT Project. The guide complements this directory and does not establish governing authority. See the [public ecosystem overview and project relationship diagrams](ecosystem-guide.md#architecture) for a visual introduction.
 
 ## Quick Start
 
@@ -17,7 +17,7 @@ The AI Project Registry (APR) is a public discovery and navigation index for Jar
 | Source | Responsibility |
 | --- | --- |
 | [README.md](README.md) | Project directory, relationships, source routing, installation, verification and registry maintenance guidance |
-| [ecosystem-guide.md](ecosystem-guide.md) | Ecosystem architecture, support, troubleshooting and optional dedicated ChatGPT Project setup |
+| [ecosystem-guide.md](ecosystem-guide.md) | Ecosystem architecture, support, troubleshooting and AI Ecosystem Hub navigation |
 
 ## Project Directory
 
@@ -43,6 +43,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
 | [Concept Tickets](https://github.com/jaredwines/concept-tickets) | Develop concepts and hand off implementation planning | Unarchived | [Project system](https://github.com/jaredwines/concept-tickets/blob/main/project-system.md) |
+| [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) | General-purpose ChatGPT assistant for ecosystem questions, integrations and improvements | Unarchived | [Project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [README](https://github.com/jaredwines/ai-ecosystem-hub) |
 
 ### Operational Support
 
@@ -65,6 +66,9 @@ This directory lists verified public projects only. GitHub archival status is di
 | --- | --- |
 | Concept Tickets → Optimon | Implementation planning handoff; publication is not implementation authorization |
 | Concept Tickets → Project Source Framework | Project source configuration and maintenance |
+| AI Ecosystem Hub → AI Project Registry | On-demand discovery and navigation; no execution authority |
+| AI Ecosystem Hub → Project Source Framework | Hub source management; repository publication does not establish native activation |
+| AI Ecosystem Hub → Optimon and CRIF | Applicable planning, audits and maintenance impact review; separate authorization required |
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
 | Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
