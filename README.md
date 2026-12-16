@@ -4,7 +4,7 @@ The AI Project Registry (APR) is a public discovery and navigation index for Jar
 
 **AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
-**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and optional AI Projects Support ChatGPT Project setup. The guide complements this directory and does not establish governing authority.
+**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and optional AI Projects Support ChatGPT Project setup. The guide complements this directory and does not establish governing authority. See the [public ecosystem overview and project relationship diagrams](ecosystem-guide.md#architecture) for a visual introduction.
 
 ## Quick Start
 

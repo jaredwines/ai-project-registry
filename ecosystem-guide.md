@@ -4,20 +4,90 @@ Use this guide to understand and support the AI ecosystem across ChatGPT, Codex 
 
 ## Architecture
 
+The two views below complement the public directory: the first shows its complete registered public project coverage, and the second illustrates selected documented relationships. AI Projects Support may consult APR when discovery is needed; a known project can be used directly.
+
+### Public ecosystem overview
+
 ```mermaid
 flowchart TD
-    accTitle: AI ecosystem support and discovery
-    accDescr: A support request uses the registry when discovery is needed, then selects the relevant project or optional standard. Each owning project retains independent authority.
-    S["AI Projects Support"] --> R["AI Project Registry (APR)"]
-    R --> P["Owning project"]
-    R --> O["Optimon: planning"]
-    R --> C["CRIF: impact review"]
-    R --> F["PSF: ChatGPT sources"]
-    R --> U["UCIT: Codex integration"]
-    R --> T["README Template: documentation"]
+    accTitle: Public AI ecosystem overview
+    accDescr: APR lists ten independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets; operational support contains Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
+    APR["AI Project Registry (APR)"]
+
+    subgraph M["Methodologies"]
+        direction TB
+        O["Optimon"]
+    end
+
+    subgraph F["Frameworks and Templates"]
+        direction TB
+        PSF["PSF: ChatGPT sources"]
+        CRIF["CRIF: impact review"]
+        URT["Universal README Template"]
+        UCIT["UCIT: Codex integration"]
+    end
+
+    subgraph P["AI Projects"]
+        direction TB
+        CT["Concept Tickets"]
+    end
+
+    subgraph S["Operational Support"]
+        direction TB
+        RS["Rotom Support"]
+        SDS["Steam Deck Support"]
+    end
+
+    subgraph R["Supporting Repositories"]
+        direction TB
+        RC["Rotom Compose"]
+        CI["ChatGPT Custom Instructions"]
+    end
+
+    APR -->|Lists| M
+    APR -->|Lists| F
+    APR -->|Lists| P
+    APR -->|Lists| S
+    APR -->|Lists| R
 ```
 
-The arrows are optional navigation paths, not authority or runtime dependencies. A known project can be used directly. The [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) repository provides a versioned copy of general assistant instructions; its publication does not configure an active client.
+**Legend:** A box is a public project, a group is a directory category, and a labeled arrow from APR indicates directory navigation. The categories and project names, including expanded abbreviations, are defined in the [project directory](README.md#project-directory) and the responsibilities table below. These arrows do not indicate authority, execution permission or runtime dependencies.
+
+### Selected project relationships
+
+```mermaid
+flowchart TD
+    accTitle: Selected public project relationships
+    accDescr: Concept Tickets references Optimon for planning and PSF for source management. PSF optionally references the Universal README Template; Optimon optionally references UCIT. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance respectively. Rotom Compose references Rotom Support for operational guidance.
+    CT["Concept Tickets"]
+    O["Optimon"]
+    PSF["PSF"]
+    URT["Universal README Template"]
+    UCIT["UCIT"]
+    CI["ChatGPT Custom Instructions"]
+    APR["AI Project Registry"]
+    CRIF["CRIF"]
+    RC["Rotom Compose"]
+    RS["Rotom Support"]
+
+    CT -->|Planning handoff| O
+    CT -->|Source management| PSF
+    PSF -->|Optional documentation template| URT
+    O -->|Optional Codex integration template| UCIT
+
+    CI -->|Planning guidance| O
+    CI -->|Project discovery| APR
+    CI -->|Change-impact review| CRIF
+    CI -->|Diagnostic guidance| RS
+
+    RC -->|Operational guidance| RS
+```
+
+**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. Steam Deck Support is included in the overview as an independent support project; no additional relationship is implied.
+
+The [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) repository provides a versioned copy of general assistant instructions; its publication does not configure an active client. CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) instead uses source-to-potential-consumer direction for change-impact assessment. Consult that inventory and the owning sources for detailed evidence rather than duplicating it in the diagrams.
+
+Keep both views aligned with material changes to the public directory or the depicted relationships under the maintenance guidance below. Verify public visibility and owning-source evidence before changing a diagram; do not update it for ordinary upstream commits or introduce automated downstream changes.
 
 ## Responsibilities and relationships
 
