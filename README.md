@@ -4,7 +4,7 @@ The AI Project Registry (APR) is a public discovery and navigation index for Jar
 
 **AI onboarding and maintenance:** Provide this repository's URL to an assistant and request project discovery, installation, verification or registry maintenance. Retrieve the complete raw Markdown of this README, including its AI ONBOARDING and AI MAINTENANCE comments, through authorized access. HTML comments are public content, not private storage. Disclose unavailable required sources instead of guessing.
 
-**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and the dedicated AI Ecosystem Hub ChatGPT Project. The guide complements this directory and does not establish governing authority. See the [public ecosystem overview and project relationship diagrams](ecosystem-guide.md#architecture) for a visual introduction.
+**Ecosystem support:** See the [AI Ecosystem and Support Guide](ecosystem-guide.md) for architecture, project relationships, troubleshooting and the native AI Ecosystem Hub project. The guide complements this directory and does not establish governing authority. See the [public ecosystem overview and project relationship diagrams](ecosystem-guide.md#architecture) for a visual introduction.
 
 ## Quick Start
 
@@ -33,7 +33,7 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
-| [Project Source Framework](https://github.com/jaredwines/project-source-framework) | GitHub-backed source management for ChatGPT Projects | Candidate | [Framework README](https://github.com/jaredwines/project-source-framework) and [source workflow](https://github.com/jaredwines/project-source-framework/blob/main/project-source-workflow.md) |
+| [Project Source Framework](https://github.com/jaredwines/project-source-framework) | Retired ChatGPT source framework retained for historical recovery; no new installations | Deprecated | [Framework README](https://github.com/jaredwines/project-source-framework) and [source workflow](https://github.com/jaredwines/project-source-framework/blob/main/project-source-workflow.md) |
 | [Cross-Repository Impact Framework](https://github.com/jaredwines/cross-repository-impact-framework) | Documentation-only method for assessing cross-repository effects during authorized maintenance | Candidate (documentation-only) | [Framework README](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/README.md) and [impact workflow](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md) |
 | [Universal README Template](https://github.com/jaredwines/universal-readme-template) | Reusable documentation template | Unarchived | [README template](https://github.com/jaredwines/universal-readme-template/blob/main/readme-template.md) |
 | [Universal Codex Integration Template](https://github.com/jaredwines/universal-codex-integration-template) | Optional standard for creating, maintaining and verifying native Codex skills and AGENTS.md instructions | Candidate (documentation-only) | [Codex integration template](https://github.com/jaredwines/universal-codex-integration-template/blob/main/codex-integration-template.md) |
@@ -43,7 +43,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
 | [Concept Tickets](https://github.com/jaredwines/concept-tickets) | Develop concepts and hand off implementation planning | Unarchived | [Project system](https://github.com/jaredwines/concept-tickets/blob/main/project-system.md) and [native entry point](https://github.com/jaredwines/concept-tickets/blob/main/AGENTS.md) |
-| [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) | General-purpose assistant for ecosystem questions, integrations and improvements across ChatGPT and native AI clients | Unarchived | [Project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [README](https://github.com/jaredwines/ai-ecosystem-hub) and [native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) |
+| [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) | General-purpose assistant for ecosystem questions, integrations and improvements in capable native AI clients | Unarchived | [Project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [README](https://github.com/jaredwines/ai-ecosystem-hub) and [native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) |
 
 ### Operational Support
 
@@ -65,11 +65,9 @@ This directory lists verified public projects only. GitHub archival status is di
 | Relationship | Responsibility |
 | --- | --- |
 | Concept Tickets → Optimon | Implementation planning handoff; publication is not implementation authorization |
-| Concept Tickets → Project Source Framework | ChatGPT Project source configuration and maintenance |
 | AI Ecosystem Hub → AI Project Registry | On-demand discovery and navigation; no execution authority |
-| AI Ecosystem Hub → Project Source Framework | Hub ChatGPT Project source management; repository publication does not establish client activation |
 | AI Ecosystem Hub → Optimon and CRIF | Applicable planning, audits and maintenance impact review; separate authorization required |
-| Project Source Framework → Universal README Template | Optional authorized documentation integration |
+| Project Source Framework → Universal README Template | Historical optional documentation reference; independent template remains usable |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
 | Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
 | Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
@@ -140,7 +138,7 @@ For each intended account or Codex profile:
 
 - Confirm the discovery instruction exists exactly once in the effective saved instructions; compare with the pre-change baseline when available and verify unrelated instructions and permissions are preserved.
 - In a fresh session, request project discovery or ask which sources govern a Rotom Support or Concept Tickets task. Confirm authorized retrieval of this README, correct routing and retrieval of the relevant governing sources without performing changes.
-- In read-only representative routing scenarios, confirm applicable ChatGPT Project integration routes to PSF, README template work to the Universal README Template, and native Codex integration design or template maintenance to UCIT. Confirm dual-platform integration keeps independent routes, existing native installation follows the owning project's procedure, and direct authorized source retrieval requires no framework or template. Check that applicable current eligibility policies remain authoritative, excluded or unverified governed operations stop, and explicitly authorized nonpublic sources remain private. Confirm known projects can continue without optional discovery when their required sources are available. Do not perform installations or modifications merely to test routing.
+- In read-only representative routing scenarios, confirm new ChatGPT integration follows the owning project's current native procedure without installing deprecated PSF, README template work to the Universal README Template, and native Codex integration design or template maintenance to UCIT. Confirm dual-platform integration keeps independent routes, existing native installation follows the owning project's procedure, and direct authorized source retrieval requires no framework or template. Check that applicable current eligibility policies remain authoritative, excluded or unverified governed operations stop, and explicitly authorized nonpublic sources remain private. Confirm known projects can continue without optional discovery when their required sources are available. Do not perform installations or modifications merely to test routing.
 - Confirm an unrelated request does not require registry retrieval, and a discovery request does not initiate installation, planning or execution. Verify existing Optimon routing with a read-only source-identification request or other authorized test; do not initiate an unnecessary plan or audit.
 - Confirm repeated installation would make no change when the instruction is already correct. Read-only verification must not alter settings or files.
 - Report the actual source revision, saved configuration, activation and behavioral test results separately. If a fresh session, saved configuration or required source cannot be inspected, report the specific outstanding check and provide manual verification steps.
@@ -163,7 +161,7 @@ Use the same request to install, update and verify a designated project, while a
 
 > Install, update, and verify the designated AI project using https://github.com/jaredwines/ai-project-registry for discovery when necessary.
 >
-> Identify the intended project and follow its authoritative installation, update, and verification procedures. Use the Project Source Framework where applicable; otherwise follow the project's native procedure.
+> Identify the intended project and follow its authoritative installation, update, and verification procedures. Follow the project's current native procedure; do not install or reactivate deprecated PSF.
 >
 > Preserve existing instructions, integrations, permissions, project-specific safeguards, and unrelated content. Operate only within the authorized project scope. Do not initialize or modify unrelated projects.
 >
@@ -173,17 +171,17 @@ Use the same request to install, update and verify a designated project, while a
 
 Identify and confirm the target project, repository, and applicable configuration before any modification. If the target is already supplied or configured, use it directly; the registry is optional and must not redirect an existing project. If the target is ambiguous or conflicts with the current project, resolve that ambiguity before proceeding. For nonpublic projects, use explicitly provided and authorized sources without exposing their identities, links or contents in this public registry.
 
-Follow the [Project Source Framework](https://github.com/jaredwines/project-source-framework) for applicable ChatGPT Projects and each independent project's native procedures otherwise. Retrieve and follow the actual project-owned governing sources and required dependencies. Installation of the registry's own discovery instruction, documented in [Installation](#installation), is a distinct operation and does not install any listed project.
+Follow each independent project's current native procedures. [PSF](https://github.com/jaredwines/project-source-framework) is deprecated and retained for historical recovery, not new installations; existing pinned installations require their owning removal and preservation safeguards. Retrieve and follow the actual project-owned governing sources and required dependencies. Installation of the registry's own discovery instruction, documented in [Installation](#installation), is a distinct operation and does not install any listed project.
 
 Select by the requested operation and the owning project's existing requirements:
 
 | Operation | Applicable route |
 | --- | --- |
 | Discover or identify a project | Use the registry when needed; follow the project's own authoritative entry point. |
-| Establish or maintain ChatGPT Project source integration | [Project Source Framework (PSF)](https://github.com/jaredwines/project-source-framework/blob/main/project-source-workflow.md), only where applicable. |
+| Establish or maintain ChatGPT Project source integration | Follow the owning project's current procedure. Deprecated [PSF](https://github.com/jaredwines/project-source-framework) is retained for existing-installation preservation and authorized removal/recovery, not new adoption. |
 | Create, improve or maintain a README using a template | [Universal README Template](https://github.com/jaredwines/universal-readme-template/blob/main/readme-template.md), independently of PSF and UCIT. |
 | Design, adopt or maintain a native Codex integration using a template | [Universal Codex Integration Template (UCIT)](https://github.com/jaredwines/universal-codex-integration-template/blob/main/codex-integration-template.md); choose a skill, AGENTS.md, both or neither as justified. |
-| Establish both ChatGPT and Codex integrations | Evaluate PSF and UCIT independently; share project-owned canonical sources where appropriate, not integration dependencies. |
+| Establish both ChatGPT and Codex integrations | Evaluate each client's native procedure independently; apply UCIT only when applicable and share project-owned canonical sources without installing deprecated PSF. |
 | Install, update or verify an existing native integration | Follow the owning project's native procedure; apply UCIT only when requested or applicable under that project's adopted maintenance guidance. |
 | Maintain an existing project or adopted standard | Follow the owning project's governing sources and only the applicable adopted standards; retain working content when no meaningful change is justified. |
 | Assess cross-repository effects of specified authorized changes | Use the [Cross-Repository Impact Framework (CRIF)](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md) when requested or applicable under adopted maintenance guidance; verify relevant evidence and report impacts privately. Downstream remediation requires separate authorization. |
@@ -202,6 +200,8 @@ Update only when a qualifying project is added, renamed, removed, archived, chan
 Maintain the ecosystem guide only when material changes to public responsibilities, relationships, support guidance or routing justify it. Verify affected links and public visibility, preserve project-owned authority and use CRIF for applicable maintenance-time impact assessment; do not duplicate its detailed inventory.
 
 ## Validation Status
+
+**PSF retirement:** Concept Tickets and Hub removed their public repository integrations at [e39a7c8](https://github.com/jaredwines/concept-tickets/commit/e39a7c8ec438b817a07c6823c82f21c2a398b0b6) and [8b1f261](https://github.com/jaredwines/ai-ecosystem-hub/commit/8b1f261ee66c589b1ac94e0591673cca50f57153). PSF is deprecated and listed for recovery only. Private repositories and active ChatGPT settings were not inspected; GitHub archival status must be verified separately. Earlier validation notes below are dated historical evidence.
 
 Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. A ninth public entry, ChatGPT Custom Instructions, was verified and added on December 15, 2026; repository source inspection does not verify saved ChatGPT settings or activation. A tenth public entry, the Cross-Repository Impact Framework, was verified and added on December 15, 2026; it is a documentation-only candidate, not a validated runtime integration. An eleventh public entry, Home Infrastructure Support, was verified and added on December 16, 2026 following its public visibility transition; published source verification does not establish native skill activation or infrastructure access. A twelfth public entry, AI Ecosystem Hub, was verified and added on December 16, 2026; repository source verification does not establish native ChatGPT settings, activation or operational readiness. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
 

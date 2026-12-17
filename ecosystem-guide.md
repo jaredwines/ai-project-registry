@@ -11,7 +11,7 @@ The two views below complement the public directory: the first shows its complet
 ```mermaid
 flowchart TD
     accTitle: Public AI ecosystem overview
-    accDescr: APR lists twelve independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains PSF, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets and AI Ecosystem Hub; operational support contains Home Infrastructure Support, Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
+    accDescr: APR lists twelve independent public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains deprecated PSF for recovery, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets and AI Ecosystem Hub; operational support contains Home Infrastructure Support, Rotom Support and Steam Deck Support; supporting repositories contains Rotom Compose and ChatGPT Custom Instructions.
     APR["AI Project Registry (APR)"]
 
     subgraph M["Methodologies"]
@@ -21,7 +21,7 @@ flowchart TD
 
     subgraph F["Frameworks and Templates"]
         direction TB
-        PSF["PSF: ChatGPT sources"]
+        PSF["PSF: deprecated recovery reference"]
         CRIF["CRIF: impact review"]
         URT["Universal README Template"]
         UCIT["UCIT: Codex integration"]
@@ -60,10 +60,10 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning and PSF for ChatGPT source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review. AI Ecosystem Hub references APR for discovery, PSF for ChatGPT source management, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
+    accDescr: Concept Tickets references Optimon for planning. PSF is deprecated and retains historical references to the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review. AI Ecosystem Hub references APR for discovery, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
     CT["Concept Tickets"]
     O["Optimon"]
-    PSF["PSF"]
+    PSF["PSF: deprecated"]
     URT["Universal README Template"]
     UCIT["UCIT"]
     CI["ChatGPT Custom Instructions"]
@@ -76,8 +76,7 @@ flowchart TD
     HUB["AI Ecosystem Hub"]
 
     CT -->|Planning handoff| O
-    CT -->|ChatGPT source management| PSF
-    PSF -->|Optional documentation template| URT
+    PSF -->|Historical template reference| URT
 
     O -->|Optional Codex integration template| UCIT
     UCIT -->|Integration planning| O
@@ -102,7 +101,6 @@ flowchart TD
     HIS -->|Maintenance impact review| CRIF
 
     HUB -->|Project discovery| APR
-    HUB -->|ChatGPT source management| PSF
     HUB -->|Planning methodology| O
     HUB -->|Change-impact review| CRIF
     HUB -->|Infrastructure routing| HIS
@@ -110,7 +108,7 @@ flowchart TD
 
 **Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. HIS coordinates infrastructure support without replacing independent Rotom Support and Steam Deck Support operational authority.
 
-**Repository relationships and environment integrations:** These diagrams describe public repository references, not a particular ChatGPT account, Codex workspace, machine or installed configuration. ChatGPT Custom Instructions is a [versioned source](https://github.com/jaredwines/chatgpt-custom-instructions) for general ChatGPT instructions, not a controller of Codex workspaces; publication does not activate client settings. An authorized Codex environment may use Optimon for planning and an owning project's sources for implementation independently, through its applicable native skills, instructions or direct authorized retrieval. PSF applies exclusively to ChatGPT Project source management; UCIT is an optional standard for native Codex integration design and maintenance, not an installation or runtime dependency. Actual installation, activation, access and behavior require separate verification.
+**Repository relationships and environment integrations:** These diagrams describe public repository references, not a particular ChatGPT account, Codex workspace, machine or installed configuration. ChatGPT Custom Instructions is a [versioned source](https://github.com/jaredwines/chatgpt-custom-instructions) for general ChatGPT instructions, not a controller of Codex workspaces; publication does not activate client settings. An authorized Codex environment may use Optimon for planning and an owning project's sources for implementation independently, through its applicable native skills, instructions or direct authorized retrieval. PSF is a deprecated historical ChatGPT Project source framework, retained for recovery rather than new installations; UCIT is an optional standard for native Codex integration design and maintenance, not an installation or runtime dependency. Actual installation, activation, access and behavior require separate verification.
 
 CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) instead uses source-to-potential-consumer direction for change-impact assessment. Consult that inventory and the owning sources for detailed evidence rather than duplicating it in the diagrams. Apply CRIF for applicable authorized repository maintenance; Optimon applies to substantive planning, not automatically to every impact review.
 
@@ -125,17 +123,17 @@ The [project directory](README.md#project-directory) is the source for current p
 | AI Project Registry (APR) | Discover projects and route requests |
 | Optimon | Substantive planning and applicable cumulative quality audits |
 | Cross-Repository Impact Framework (CRIF) | Assess material effects of specified repository changes |
-| Project Source Framework (PSF) | Applicable ChatGPT Project source management |
+| Project Source Framework (PSF) | Deprecated historical source framework; existing-installation preservation and authorized removal/recovery only |
 | Universal Codex Integration Template (UCIT) | Applicable native Codex integration design and maintenance |
 | Universal README Template | Applicable documentation improvements |
 | ChatGPT Custom Instructions | Versioned general ChatGPT instructions |
 | Concept Tickets | Develop concepts and hand off implementation planning |
-| AI Ecosystem Hub | General-purpose assistant through ChatGPT and native clients for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
+| AI Ecosystem Hub | General-purpose assistant through capable native clients for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
 | Home Infrastructure Support (HIS) | Coordinates applicable infrastructure planning and support; native Codex skill and reference-only ChatGPT use; owning projects retain operational authority |
 | Rotom Support and Rotom Compose | Independent operational guidance and deployment definitions, respectively |
 | Steam Deck Support | Independent SteamOS support and recovery guidance |
 
-For example, Concept Tickets references Optimon for planning handoffs and PSF for applicable source operations. HIS references Optimon for substantive planning and routes infrastructure work to the applicable owning project; it grants no access and does not replace native procedures. Rotom Compose complements Rotom Support; neither automatically changes the other. PSF and UCIT serve distinct client platforms. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
+For example, Concept Tickets references Optimon for planning handoffs and uses its own native source contract. Concept Tickets and Hub no longer install PSF. HIS references Optimon for substantive planning and routes infrastructure work to the applicable owning project; it grants no access and does not replace native procedures. Rotom Compose complements Rotom Support; neither automatically changes the other. Deprecated PSF is retained for historical recovery; UCIT remains an independent optional native integration standard. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
 
 For evidence-backed change-impact relationships, consult CRIF's [relationship inventory](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/repository-relationships.md) and [canonical workflow](https://github.com/jaredwines/cross-repository-impact-framework/blob/main/cross-repository-impact-workflow.md). That inventory uses source-to-potential-consumer direction, unlike discovery navigation. A reference is not proof of adoption, active settings or a mandatory update. Do not maintain a second detailed impact inventory here.
 
@@ -150,7 +148,7 @@ Use the [registry routing table](README.md#project-installation-routing-and-isol
 | Develop or revise an implementation plan | Optimon's [methodology](https://github.com/jaredwines/optimon/blob/main/universal-ai-planning-process.md) |
 | Assess cumulative quality or regression risk | Optimon's applicable audit method |
 | Assess a specified repository change | CRIF's canonical workflow |
-| Manage an eligible ChatGPT Project source integration | PSF when applicable; otherwise the owning project's native procedure |
+| Manage a ChatGPT Project source integration | Owning project's current procedure; no new PSF adoption. Preserve existing pinned installations pending authorized, verified removal or recovery. |
 | Design an eligible Codex integration | UCIT when applicable; otherwise the owning project's native procedure |
 | Improve an eligible README using a template | Universal README Template |
 | Diagnose an operational issue | For applicable home infrastructure work, consult [HIS](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md) for routing and the owning support project's current governing instructions and authorized capabilities |
@@ -159,7 +157,7 @@ Follow the actual project's requirements before acting. Retrieve complete releva
 
 ## ChatGPT and Codex
 
-ChatGPT can consult authorized GitHub sources directly. Existing ChatGPT Projects that adopt PSF follow their own installed workflow, system, revision and recovery requirements. Direct reference retrieval does not require installing PSF.
+ChatGPT can consult authorized GitHub sources directly. PSF is deprecated; any existing pinned ChatGPT installation retains its owning workflow, system, revision and recovery safeguards until separately authorized removal or recovery. Do not install or reactivate it. Direct reference retrieval does not require installing PSF.
 
 Codex uses its own native instructions and skills in each intended environment. Verify the effective profile, instruction precedence, installed integration and actual behavior there; do not assume settings propagate across devices. Direct reference retrieval needs no additional skill or local clone. Dual-platform projects may share canonical sources while retaining independent native configurations.
 
@@ -195,10 +193,12 @@ Public files, HTML comments, diagrams, commit messages and history must not cont
 
 Discovery, reading, planning, support and impact assessment never independently authorize execution. Separate permission is required for writes, installations, settings changes, downstream remediation and operational actions. Keep projects' instructions, state and records separate. No additional framework, synchronization service, shared runtime or automatic maintenance is required.
 
-## AI Ecosystem Hub — dedicated ChatGPT Project
+<a id="ai-ecosystem-hub--dedicated-chatgpt-project"></a>
 
-[AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) is the general-purpose ChatGPT assistant for discussing, understanding, integrating and improving the AI ecosystem. It uses APR for on-demand discovery and follows independent project-owned sources. It is read-only by default and grants no operational authority.
+## AI Ecosystem Hub — native AI project
 
-For installation, native Project Instructions, verification and recovery, follow the [Hub README](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/README.md), [project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and applicable installed PSF workflow. A dedicated private ChatGPT Project and authorized GitHub access are required for the ChatGPT integration; repository publication alone does not establish activation. Native AI clients instead follow the [Hub native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) in an existing verified checkout, without a ChatGPT Project or PSF installation.
+[AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) is the general-purpose native AI assistant for discussing, understanding, integrating and improving the AI ecosystem. It uses APR for on-demand discovery and follows independent project-owned sources. It is read-only by default and grants no operational authority.
+
+For setup, verification and recovery, follow the [Hub README](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/README.md), [project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) in an existing verified checkout. PSF and its ChatGPT bootstrap were removed at [8b1f261](https://github.com/jaredwines/ai-ecosystem-hub/commit/8b1f261ee66c589b1ac94e0591673cca50f57153). No dedicated ChatGPT Project is required for native operation; repository publication does not establish client activation or removal of private ChatGPT settings.
 
 The Hub replaces the earlier optional AI Projects Support setup guidance, not any existing project or global instruction. Preserve existing native settings and user material; changes to an existing ChatGPT Project require separate scoped authorization. Direct reference retrieval through APR remains available without installing or using the Hub.
