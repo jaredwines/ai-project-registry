@@ -60,7 +60,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning and PSF for applicable source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review. AI Ecosystem Hub references APR for discovery, PSF for source management, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
+    accDescr: Concept Tickets references Optimon for planning and PSF for ChatGPT source management. PSF optionally references the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Rotom Compose references Rotom Support for operational guidance, and Rotom Support references Rotom Compose for reviewed deployment configuration. ChatGPT Custom Instructions references HIS for infrastructure routing; HIS references Optimon for planning, Rotom Support and Steam Deck Support for operational procedures, Rotom Compose for reviewed configuration, and CRIF for applicable maintenance impact review. AI Ecosystem Hub references APR for discovery, PSF for ChatGPT source management, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
     CT["Concept Tickets"]
     O["Optimon"]
     PSF["PSF"]
@@ -76,7 +76,7 @@ flowchart TD
     HUB["AI Ecosystem Hub"]
 
     CT -->|Planning handoff| O
-    CT -->|Applicable source management| PSF
+    CT -->|ChatGPT source management| PSF
     PSF -->|Optional documentation template| URT
 
     O -->|Optional Codex integration template| UCIT
@@ -102,7 +102,7 @@ flowchart TD
     HIS -->|Maintenance impact review| CRIF
 
     HUB -->|Project discovery| APR
-    HUB -->|Source management| PSF
+    HUB -->|ChatGPT source management| PSF
     HUB -->|Planning methodology| O
     HUB -->|Change-impact review| CRIF
     HUB -->|Infrastructure routing| HIS
@@ -130,7 +130,7 @@ The [project directory](README.md#project-directory) is the source for current p
 | Universal README Template | Applicable documentation improvements |
 | ChatGPT Custom Instructions | Versioned general ChatGPT instructions |
 | Concept Tickets | Develop concepts and hand off implementation planning |
-| AI Ecosystem Hub | General-purpose ChatGPT interface for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
+| AI Ecosystem Hub | General-purpose assistant through ChatGPT and native clients for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
 | Home Infrastructure Support (HIS) | Coordinates applicable infrastructure planning and support; native Codex skill and reference-only ChatGPT use; owning projects retain operational authority |
 | Rotom Support and Rotom Compose | Independent operational guidance and deployment definitions, respectively |
 | Steam Deck Support | Independent SteamOS support and recovery guidance |
@@ -162,6 +162,10 @@ Follow the actual project's requirements before acting. Retrieve complete releva
 ChatGPT can consult authorized GitHub sources directly. Existing ChatGPT Projects that adopt PSF follow their own installed workflow, system, revision and recovery requirements. Direct reference retrieval does not require installing PSF.
 
 Codex uses its own native instructions and skills in each intended environment. Verify the effective profile, instruction precedence, installed integration and actual behavior there; do not assume settings propagate across devices. Direct reference retrieval needs no additional skill or local clone. Dual-platform projects may share canonical sources while retaining independent native configurations.
+
+Other capable AI assistants may use the same project-owned sources through their supported native instruction mechanism. Keep domain behavior and portable records in their owning projects; add only the smallest necessary client adapter, and verify actual instruction loading, tools, permissions and behavior independently. Provider-neutral source content does not imply identical client capabilities or permission enforcement.
+
+Where the owning contract permits, native clients use existing verified canonical checkouts as primary working sources and GitHub for required freshness checks, version history and authorized synchronization. Read governing content at applicable committed revisions, preserve unique local work, and distinguish local writes, commits and verified remote publication. An unavailable required source or freshness check stops affected work; an offline checkout must not be presented as verified current. Do not create checkouts or alter integrations merely to retrieve a source.
 
 For registry discovery setup, see [Installation](README.md#installation) and [Installation Verification](README.md#installation-verification). Do not replace unrelated active instructions or copy whole frameworks into global settings.
 
@@ -195,6 +199,6 @@ Discovery, reading, planning, support and impact assessment never independently 
 
 [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) is the general-purpose ChatGPT assistant for discussing, understanding, integrating and improving the AI ecosystem. It uses APR for on-demand discovery and follows independent project-owned sources. It is read-only by default and grants no operational authority.
 
-For installation, native Project Instructions, verification and recovery, follow the [Hub README](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/README.md), [project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and applicable installed PSF workflow. A dedicated private ChatGPT Project and authorized GitHub access are required for native use; repository publication alone does not establish activation.
+For installation, native Project Instructions, verification and recovery, follow the [Hub README](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/README.md), [project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and applicable installed PSF workflow. A dedicated private ChatGPT Project and authorized GitHub access are required for the ChatGPT integration; repository publication alone does not establish activation. Native AI clients instead follow the [Hub native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) in an existing verified checkout, without a ChatGPT Project or PSF installation.
 
 The Hub replaces the earlier optional AI Projects Support setup guidance, not any existing project or global instruction. Preserve existing native settings and user material; changes to an existing ChatGPT Project require separate scoped authorization. Direct reference retrieval through APR remains available without installing or using the Hub.

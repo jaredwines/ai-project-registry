@@ -42,8 +42,8 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
-| [Concept Tickets](https://github.com/jaredwines/concept-tickets) | Develop concepts and hand off implementation planning | Unarchived | [Project system](https://github.com/jaredwines/concept-tickets/blob/main/project-system.md) |
-| [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) | General-purpose ChatGPT assistant for ecosystem questions, integrations and improvements | Unarchived | [Project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [README](https://github.com/jaredwines/ai-ecosystem-hub) |
+| [Concept Tickets](https://github.com/jaredwines/concept-tickets) | Develop concepts and hand off implementation planning | Unarchived | [Project system](https://github.com/jaredwines/concept-tickets/blob/main/project-system.md) and [native entry point](https://github.com/jaredwines/concept-tickets/blob/main/AGENTS.md) |
+| [AI Ecosystem Hub](https://github.com/jaredwines/ai-ecosystem-hub) | General-purpose assistant for ecosystem questions, integrations and improvements across ChatGPT and native AI clients | Unarchived | [Project system](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/project-system.md) and [README](https://github.com/jaredwines/ai-ecosystem-hub) and [native entry point](https://github.com/jaredwines/ai-ecosystem-hub/blob/main/AGENTS.md) |
 
 ### Operational Support
 
@@ -65,9 +65,9 @@ This directory lists verified public projects only. GitHub archival status is di
 | Relationship | Responsibility |
 | --- | --- |
 | Concept Tickets → Optimon | Implementation planning handoff; publication is not implementation authorization |
-| Concept Tickets → Project Source Framework | Project source configuration and maintenance |
+| Concept Tickets → Project Source Framework | ChatGPT Project source configuration and maintenance |
 | AI Ecosystem Hub → AI Project Registry | On-demand discovery and navigation; no execution authority |
-| AI Ecosystem Hub → Project Source Framework | Hub source management; repository publication does not establish native activation |
+| AI Ecosystem Hub → Project Source Framework | Hub ChatGPT Project source management; repository publication does not establish client activation |
 | AI Ecosystem Hub → Optimon and CRIF | Applicable planning, audits and maintenance impact review; separate authorization required |
 | Project Source Framework → Universal README Template | Optional authorized documentation integration |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
@@ -204,6 +204,8 @@ Maintain the ecosystem guide only when material changes to public responsibiliti
 ## Validation Status
 
 Seven public entries were confirmed through authorized repository metadata and source inspection on December 13, 2026. An eighth entry, the Universal Codex Integration Template, was verified and added on December 14, 2026; it is a documentation-only candidate, not a validated runtime integration. A ninth public entry, ChatGPT Custom Instructions, was verified and added on December 15, 2026; repository source inspection does not verify saved ChatGPT settings or activation. A tenth public entry, the Cross-Repository Impact Framework, was verified and added on December 15, 2026; it is a documentation-only candidate, not a validated runtime integration. An eleventh public entry, Home Infrastructure Support, was verified and added on December 16, 2026 following its public visibility transition; published source verification does not establish native skill activation or infrastructure access. A twelfth public entry, AI Ecosystem Hub, was verified and added on December 16, 2026; repository source verification does not establish native ChatGPT settings, activation or operational readiness. This is a curated public directory, not an exhaustive inventory; some candidate documentation was unavailable. Installation guidance is documented; actual ChatGPT and Codex installation, activation, fresh-session routing tests and rendered presentation checks remain outstanding. Do not treat source inspection as operational validation.
+
+**Native source verification, December 16, 2026:** Concept Tickets and AI Ecosystem Hub now publish thin native entry points over their shared project systems. Fresh read-only Codex tests at [Concept Tickets 5666d78](https://github.com/jaredwines/concept-tickets/commit/5666d780370a15f161f8e203b6177572a30d406c), [Hub 6eede63](https://github.com/jaredwines/ai-ecosystem-hub/commit/6eede6301f8ea049628e2a56c333cf4f82cba5e9) and [HIS ae8b167](https://github.com/jaredwines/home-infrastructure-support/commit/ae8b1672034afc2e30be4f42bc12c9719fd6e7c9) passed pinned-source routing and synthetic authorization/failure cases. These tests do not establish other-client behavior, current remote freshness, connector readiness, operational access, rendered presentation or efficiency gains. Existing ChatGPT configuration and independent verification requirements remain in force.
 
 <!--
 AI ONBOARDING — AI ASSISTANTS ONLY
