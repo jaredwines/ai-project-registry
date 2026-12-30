@@ -57,7 +57,8 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
-| [Rotom Compose](https://github.com/jaredwines/rotom-compose) | Versioned non-secret deployment definitions | Unarchived | [Repository README](https://github.com/jaredwines/rotom-compose) and applicable Rotom Support procedures |
+| [Home Infrastructure Automation (HIA)](https://github.com/jaredwines/home-infrastructure-automation) | Ansible automation for Gateway, NAS, and PVE; Compose and recovery entry points remain fail-closed | Unarchived | [Project README](https://github.com/jaredwines/home-infrastructure-automation/blob/main/README.md) and [agent instructions](https://github.com/jaredwines/home-infrastructure-automation/blob/main/AGENTS.md) |
+| [Home Infrastructure Compose (HIC)](https://github.com/jaredwines/home-infrastructure-compose) | Versioned non-secret Compose definitions (currently Rotom) | Unarchived | [Repository README](https://github.com/jaredwines/home-infrastructure-compose) and applicable Rotom Support procedures |
 | [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) | Versioned copy of general ChatGPT custom instructions and onboarding guidance | Unarchived | [Custom instructions](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/custom-instructions.md) and [repository README](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/README.md) |
 
 ## Project Relationships
@@ -70,8 +71,10 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project Source Framework → Universal README Template | Historical optional documentation reference; independent template remains usable |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
 | Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
-| Rotom Compose → Rotom Support | Deployment definitions complement RS; RS owns operational and recovery guidance |
-| Rotom Support → Rotom Compose | References reviewed, version-controlled deployment configuration; does not grant permission or trigger deployment |
+| Home Infrastructure Support → Home Infrastructure Automation (HIA) | References the reviewed Ansible automation repository for authorized operations; HIA's current scope remains one-host information checks and fail-closed placeholders |
+| Home Infrastructure Automation (HIA) → Home Infrastructure Compose (HIC) | HIA's Compose deployment scaffold names HIC as its intended configuration source; deployment mapping remains unimplemented and fail-closed |
+| Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement RS; RS owns operational and recovery guidance |
+| Rotom Support → Home Infrastructure Compose (HIC) | References reviewed, version-controlled Compose configuration; does not grant permission or trigger deployment |
 | ChatGPT Custom Instructions → Home Infrastructure Support | Public governing source for applicable infrastructure routing; no active settings or diagnostic access implied |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
 | ChatGPT Custom Instructions → Cross-Repository Impact Framework | Maintenance-time impact review for authorized repository changes; no automatic downstream updates or runtime dependency |
