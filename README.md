@@ -57,6 +57,7 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
+| [Home Infrastructure Automation (HIA)](https://github.com/jaredwines/home-infrastructure-automation) | Ansible automation for Gateway, NAS, and PVE; Compose and recovery entry points remain fail-closed | Unarchived | [Project README](https://github.com/jaredwines/home-infrastructure-automation/blob/main/README.md) and [agent instructions](https://github.com/jaredwines/home-infrastructure-automation/blob/main/AGENTS.md) |
 | [Home Infrastructure Compose (HIC)](https://github.com/jaredwines/home-infrastructure-compose) | Versioned non-secret Compose definitions (currently Rotom) | Unarchived | [Repository README](https://github.com/jaredwines/home-infrastructure-compose) and applicable Rotom Support procedures |
 | [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) | Versioned copy of general ChatGPT custom instructions and onboarding guidance | Unarchived | [Custom instructions](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/custom-instructions.md) and [repository README](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/README.md) |
 
@@ -70,6 +71,8 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project Source Framework → Universal README Template | Historical optional documentation reference; independent template remains usable |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
 | Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
+| Home Infrastructure Support → Home Infrastructure Automation (HIA) | References the reviewed Ansible automation repository for authorized operations; HIA's current scope remains one-host information checks and fail-closed placeholders |
+| Home Infrastructure Automation (HIA) → Home Infrastructure Compose (HIC) | HIA's Compose deployment scaffold names HIC as its intended configuration source; deployment mapping remains unimplemented and fail-closed |
 | Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement RS; RS owns operational and recovery guidance |
 | Rotom Support → Home Infrastructure Compose (HIC) | References reviewed, version-controlled Compose configuration; does not grant permission or trigger deployment |
 | ChatGPT Custom Instructions → Home Infrastructure Support | Public governing source for applicable infrastructure routing; no active settings or diagnostic access implied |
