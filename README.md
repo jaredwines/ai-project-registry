@@ -70,10 +70,10 @@ This directory lists verified public projects only. GitHub archival status is di
 | AI Ecosystem Hub → Optimon and CRIF | Applicable planning, audits and maintenance impact review; separate authorization required |
 | Project Source Framework → Universal README Template | Historical optional documentation reference; independent template remains usable |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
-| Home Infrastructure Support → Rotom Support and Steam Deck Support | HIS owns routine procedures for Rotom, Gateway, NAS and PVE; RS retains recovery and rollback, and SS owns Steam Deck procedures |
+| Home Infrastructure Support → Rotom Support and Steam Deck Support | HIS owns routine procedures for Rotom, Gateway, NAS and PVE; RS retains recovery/rollback, and SS owns Steam Deck procedures. No access or execution authority is granted. |
 | Home Infrastructure Support → Home Infrastructure Automation (HIA) | References the reviewed Ansible automation repository for authorized operations; HIA's current scope remains one-host information checks and fail-closed placeholders |
 | Home Infrastructure Automation (HIA) → Home Infrastructure Compose (HIC) | HIA's Compose deployment scaffold names HIC as its intended configuration source; deployment mapping remains unimplemented and fail-closed |
-| Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement retained RS recovery and rollback guidance; HIS owns routine review and deployment authorization |
+| Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement retained RS recovery and rollback guidance; HIS governs routine review and deployment procedures |
 | Rotom Support → Home Infrastructure Compose (HIC) | References reviewed, version-controlled Compose configuration; does not grant permission or trigger deployment |
 | ChatGPT Custom Instructions → Home Infrastructure Support | Public governing source for applicable infrastructure routing; no active settings or diagnostic access implied |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
