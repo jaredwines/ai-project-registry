@@ -49,9 +49,9 @@ This directory lists verified public projects only. GitHub archival status is di
 
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
-| [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support) | Independent AI-assisted infrastructure support coordination with a standalone native Codex skill | Unarchived | [Project system](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md) and [repository README](https://github.com/jaredwines/home-infrastructure-support) |
+| [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support) | AI-assisted support coordination and routine procedures for Rotom, Gateway, NAS, PVE, and Steam Deck, with a standalone native Codex skill | Unarchived | [Project system](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md), [repository README](https://github.com/jaredwines/home-infrastructure-support), and [Steam Deck procedures](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck) |
 | [Rotom Support](https://github.com/jaredwines/rotom-support) | Recovery and rollback guidance for home infrastructure; retained while HIS recovery gates remain open | Unarchived | [Support portal](https://support.rotom.casa), [runbook index](https://github.com/jaredwines/rotom-support/blob/main/runbook/01-Rotom-Server-Inventory.md) and [maintenance contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/00-Rotom-Change-Log.md) |
-| [Steam Deck Support](https://github.com/jaredwines/steamdeck-support) | SteamOS support, diagnostics and recovery | Unarchived | [Runbook index](https://github.com/jaredwines/steamdeck-support/blob/main/runbooks/index.md) and applicable local agent instructions |
+| [Steam Deck Support (SS)](https://github.com/jaredwines/steamdeck-support) | Historical SteamOS support source; procedures transferred to HIS. Retained for provenance pending archive. | Deprecated (archive pending) | [HIS Steam Deck procedures](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck) and [SS source repository](https://github.com/jaredwines/steamdeck-support) |
 
 ### Supporting Repositories
 
