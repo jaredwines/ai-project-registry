@@ -11,7 +11,7 @@ The two views below complement the public directory: the first shows its complet
 ```mermaid
 flowchart TD
     accTitle: Public AI ecosystem overview
-    accDescr: APR lists thirteen public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains deprecated PSF for recovery, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets and AI Ecosystem Hub; operational support contains HIS, Rotom Support, and deprecated Steam Deck Support retained as a migration source pending archive; supporting repositories contains Home Infrastructure Automation (HIA), Home Infrastructure Compose (HIC) and ChatGPT Custom Instructions.
+    accDescr: APR lists thirteen public projects in five registry categories. Methodologies contains Optimon; frameworks and templates contains deprecated PSF for recovery, CRIF, the Universal README Template and UCIT; AI Projects contains Concept Tickets and AI Ecosystem Hub; operational support contains HIS, archived Rotom Support, and deprecated SS retained as a migration source pending archive; supporting repositories contains Home Infrastructure Automation (HIA), Home Infrastructure Compose (HIC) and ChatGPT Custom Instructions.
     APR["AI Project Registry (APR)"]
 
     subgraph M["Methodologies"]
@@ -36,7 +36,7 @@ flowchart TD
     subgraph S["Operational Support"]
         direction TB
         HIS["Home Infrastructure Support"]
-        RS["Rotom Support"]
+        RS["RS: archived historical source"]
         SDS["SS: deprecated; archive pending"]
     end
 
@@ -61,7 +61,7 @@ flowchart TD
 ```mermaid
 flowchart TD
     accTitle: Selected public project relationships
-    accDescr: Concept Tickets references Optimon for planning. PSF is deprecated and retains historical references to the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. Home Infrastructure Compose (HIC) references Rotom Support for operational guidance, and Rotom Support references HIC for reviewed deployment configuration. HIA references HIC as its planned Compose source; its deployment remains fail-closed. HIS references HIA for Ansible automation, Optimon for planning, Rotom Support for retained historical recovery context, and SS for historical migration provenance; HIS owns current Steam Deck procedures. AI Ecosystem Hub references APR for discovery, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
+    accDescr: Concept Tickets references Optimon for planning. PSF is deprecated and retains historical references to the Universal README Template. Optimon references UCIT for optional Codex integration design, while UCIT references Optimon for applicable integration planning. ChatGPT Custom Instructions references Optimon, APR, CRIF and Rotom Support for planning, discovery, change-impact review and diagnostic guidance. APR references CRIF for applicable maintenance impact review; CRIF references APR for optional discovery and Optimon for applicable substantive planning. HIC and Rotom Support retain historical cross-references for recovery and reviewed Compose configuration; RS is archived and not current operational guidance. HIA references HIC as its planned Compose source; its deployment remains fail-closed. HIS references HIA for Ansible automation, Optimon for planning, Rotom Support for unverified historical recovery context, and SS for historical migration provenance; HIS owns current Steam Deck procedures. AI Ecosystem Hub references APR for discovery, Optimon for planning, CRIF for impact assessment and HIS for infrastructure routing.
     CT["Concept Tickets"]
     O["Optimon"]
     PSF["PSF: deprecated"]
@@ -72,7 +72,7 @@ flowchart TD
     CRIF["CRIF"]
     HIA["Home Infrastructure Automation (HIA)"]
     HIC["Home Infrastructure Compose (HIC)"]
-    RS["Rotom Support"]
+    RS["RS: archived historical source"]
     HIS["Home Infrastructure Support"]
     SDS["Steam Deck Support"]
     HUB["AI Ecosystem Hub"]
@@ -92,13 +92,13 @@ flowchart TD
     CRIF -->|Optional discovery| APR
     CRIF -->|Applicable substantive planning| O
 
-    HIC -->|Operational guidance| RS
-    RS -->|Reviewed deployment configuration| HIC
+    HIC -->|Historical recovery context| RS
+    RS -->|Historical configuration reference| HIC
     HIA -->|Planned Compose source| HIC
 
     CI -->|Infrastructure routing| HIS
     HIS -->|Planning methodology| O
-    HIS -->|Operational procedures| RS
+    HIS -->|Unverified historical recovery context| RS
     HIS -->|Historical migration provenance| SDS
     HIS -->|Configuration reference| HIC
     HIS -->|Ansible automation reference| HIA
@@ -110,7 +110,7 @@ flowchart TD
     HUB -->|Infrastructure routing| HIS
 ```
 
-**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. HIS coordinates infrastructure support; Steam Deck procedures now reside in HIS, while SS is retained as a deprecated historical source pending archive.
+**Legend:** Each labeled arrow runs from the project making a documented reference to the referenced project. Opposite arrows have distinct meanings: references in both directions do not imply mutual control, automatic updates or mandatory dependencies. These are selected explanatory relationships, not an exhaustive dependency graph, proof of installation, automatic adoption or permission to act. HIS coordinates infrastructure support and owns current Steam Deck procedures; RS is archived and SS is deprecated pending archive, both retained as historical sources.
 
 **Repository relationships and environment integrations:** These diagrams describe public repository references, not a particular ChatGPT account, Codex workspace, machine or installed configuration. ChatGPT Custom Instructions is a [versioned source](https://github.com/jaredwines/chatgpt-custom-instructions) for general ChatGPT instructions, not a controller of Codex workspaces; publication does not activate client settings. An authorized Codex environment may use Optimon for planning and an owning project's sources for implementation independently, through its applicable native skills, instructions or direct authorized retrieval. PSF is a deprecated historical ChatGPT Project source framework, retained for recovery rather than new installations; UCIT is an optional standard for native Codex integration design and maintenance, not an installation or runtime dependency. Actual installation, activation, access and behavior require separate verification.
 
@@ -135,7 +135,7 @@ The [project directory](README.md#project-directory) is the source for current p
 | AI Ecosystem Hub | General-purpose assistant through capable native clients for questions, integration, planning and improvement; independent owning sources and authorization remain authoritative |
 | Home Infrastructure Support (HIS) | Coordinates applicable infrastructure planning and support; native Codex skill and reference-only ChatGPT use; owning projects retain operational authority |
 | Home Infrastructure Automation (HIA) | Ansible inventories and playbooks; current checks are limited and Compose/recovery entry points remain fail-closed |
-| Rotom Support and Home Infrastructure Compose (HIC) | Independent operational guidance and deployment definitions, respectively |
+| Archived Rotom Support and Home Infrastructure Compose (HIC) | Historical recovery records and reviewed deployment definitions, respectively |
 | Steam Deck Support (SS) | Deprecated historical SteamOS source; current procedures transferred to HIS; archive pending |
 
 For example, Concept Tickets references Optimon for planning handoffs and uses its own native source contract. Concept Tickets and Hub no longer install PSF. HIS references Optimon for substantive planning and routes infrastructure work to the applicable owning project; it grants no access and does not replace native procedures. HIS references HIA for Ansible automation; HIA currently supports the documented one-host check while its recovery and Compose deployment entry points remain fail-closed. HIA names HIC as the planned Compose source, but no HIA deployment integration is active. HIC complements Rotom Support; neither automatically changes the other. Deprecated PSF is retained for historical recovery; UCIT remains an independent optional native integration standard. Documentation templates are not runtime dependencies. Follow each owning project's actual sources, pins, native procedures and applicable eligibility policy.
