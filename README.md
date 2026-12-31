@@ -50,7 +50,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
 | [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support) | Independent AI-assisted infrastructure support coordination with a standalone native Codex skill | Unarchived | [Project system](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md) and [repository README](https://github.com/jaredwines/home-infrastructure-support) |
-| [Rotom Support](https://github.com/jaredwines/rotom-support) | Infrastructure support, maintenance and recovery guidance | Unarchived | [Support portal](https://support.rotom.casa), [runbook index](https://github.com/jaredwines/rotom-support/blob/main/runbook/01-Rotom-Server-Inventory.md) and [maintenance contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/00-Rotom-Change-Log.md) |
+| [Rotom Support](https://github.com/jaredwines/rotom-support) | Recovery and rollback guidance for home infrastructure; retained while HIS recovery gates remain open | Unarchived | [Support portal](https://support.rotom.casa), [runbook index](https://github.com/jaredwines/rotom-support/blob/main/runbook/01-Rotom-Server-Inventory.md) and [maintenance contract](https://github.com/jaredwines/rotom-support/blob/main/runbook/00-Rotom-Change-Log.md) |
 | [Steam Deck Support](https://github.com/jaredwines/steamdeck-support) | SteamOS support, diagnostics and recovery | Unarchived | [Runbook index](https://github.com/jaredwines/steamdeck-support/blob/main/runbooks/index.md) and applicable local agent instructions |
 
 ### Supporting Repositories
@@ -58,7 +58,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | Project | Purpose | Status | Authoritative entry point |
 | --- | --- | --- | --- |
 | [Home Infrastructure Automation (HIA)](https://github.com/jaredwines/home-infrastructure-automation) | Ansible automation for Gateway, NAS, and PVE; Compose and recovery entry points remain fail-closed | Unarchived | [Project README](https://github.com/jaredwines/home-infrastructure-automation/blob/main/README.md) and [agent instructions](https://github.com/jaredwines/home-infrastructure-automation/blob/main/AGENTS.md) |
-| [Home Infrastructure Compose (HIC)](https://github.com/jaredwines/home-infrastructure-compose) | Versioned non-secret Compose definitions (currently Rotom) | Unarchived | [Repository README](https://github.com/jaredwines/home-infrastructure-compose) and applicable Rotom Support procedures |
+| [Home Infrastructure Compose (HIC)](https://github.com/jaredwines/home-infrastructure-compose) | Versioned non-secret Compose definitions (currently Rotom) | Unarchived | [Repository README](https://github.com/jaredwines/home-infrastructure-compose) and applicable HIS routine procedures |
 | [ChatGPT Custom Instructions](https://github.com/jaredwines/chatgpt-custom-instructions) | Versioned copy of general ChatGPT custom instructions and onboarding guidance | Unarchived | [Custom instructions](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/custom-instructions.md) and [repository README](https://github.com/jaredwines/chatgpt-custom-instructions/blob/main/README.md) |
 
 ## Project Relationships
@@ -70,10 +70,10 @@ This directory lists verified public projects only. GitHub archival status is di
 | AI Ecosystem Hub → Optimon and CRIF | Applicable planning, audits and maintenance impact review; separate authorization required |
 | Project Source Framework → Universal README Template | Historical optional documentation reference; independent template remains usable |
 | Home Infrastructure Support → Optimon | Substantive infrastructure planning; no execution authorization |
-| Home Infrastructure Support → Rotom Support and Steam Deck Support | Routes operational work to the applicable owning project's procedures; no access or operational authority granted |
+| Home Infrastructure Support → Rotom Support and Steam Deck Support | HIS owns routine procedures for Rotom, Gateway, NAS and PVE; RS retains recovery and rollback, and SS owns Steam Deck procedures |
 | Home Infrastructure Support → Home Infrastructure Automation (HIA) | References the reviewed Ansible automation repository for authorized operations; HIA's current scope remains one-host information checks and fail-closed placeholders |
 | Home Infrastructure Automation (HIA) → Home Infrastructure Compose (HIC) | HIA's Compose deployment scaffold names HIC as its intended configuration source; deployment mapping remains unimplemented and fail-closed |
-| Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement RS; RS owns operational and recovery guidance |
+| Home Infrastructure Compose (HIC) → Rotom Support | Reviewed Compose definitions complement retained RS recovery and rollback guidance; HIS owns routine review and deployment authorization |
 | Rotom Support → Home Infrastructure Compose (HIC) | References reviewed, version-controlled Compose configuration; does not grant permission or trigger deployment |
 | ChatGPT Custom Instructions → Home Infrastructure Support | Public governing source for applicable infrastructure routing; no active settings or diagnostic access implied |
 | ChatGPT Custom Instructions → AI Project Registry | References the registry for project discovery and routing; the repository copy does not activate ChatGPT settings or introduce a runtime dependency |
