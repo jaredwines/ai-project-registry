@@ -51,7 +51,7 @@ This directory lists verified public projects only. GitHub archival status is di
 | --- | --- | --- | --- |
 | [Home Infrastructure Support (HIS)](https://github.com/jaredwines/home-infrastructure-support) | AI-assisted support coordination and routine procedures for Rotom, Gateway, NAS, PVE, and Steam Deck, with a standalone native Codex skill | Unarchived | [Project system](https://github.com/jaredwines/home-infrastructure-support/blob/main/project-system.md), [repository README](https://github.com/jaredwines/home-infrastructure-support), and [Steam Deck procedures](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck) |
 | [Rotom Support (RS)](https://github.com/jaredwines/rotom-support) | Archived historical recovery and rollback source; not current operational guidance | Archived | [Archived repository](https://github.com/jaredwines/rotom-support) |
-| [Steam Deck Support (SS)](https://github.com/jaredwines/steamdeck-support) | Historical SteamOS support source; procedures transferred to HIS. Retained for provenance pending archive. | Deprecated (archive pending) | [HIS Steam Deck procedures](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck) and [SS source repository](https://github.com/jaredwines/steamdeck-support) |
+| [Steam Deck Support (SS)](https://github.com/jaredwines/steamdeck-support) | Archived historical SteamOS source; procedures transferred to HIS and source history retained for provenance | Archived | [HIS Steam Deck procedures](https://github.com/jaredwines/home-infrastructure-support/tree/main/devices/steam-deck) and [SS archive](https://github.com/jaredwines/steamdeck-support) |
 
 ### Supporting Repositories
 
